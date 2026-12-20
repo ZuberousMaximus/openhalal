@@ -323,7 +323,7 @@
     {
       "id": "alcohol",
       "level": "doubtful",
-      "pattern": "\\balcoholic (?:extract|solution|tincture)\\b|(?<![а-яё])(?:спирт|этанол)(?![а-яё])|(?<![α-ω])αλκοολ|\\b(?:alcools(?! de sucre)|alcool|alcohol|alkohol|alkoholu|alkol|alcol|ethanol|ethyl alcohol|alcool ethylique|aalkolo\\w*|alkolo\\w*|etanol[oi]?|ethylalkohol|ethylalcohol|alkoholhaltig\\w*|alcoholhoudend\\w*|weingeist)\\b|アルコール|エタノール|発酵調味料|에탄올|알코올|알콜|주정",
+      "pattern": "\\be[ .\\-]?1510\\b|\\balcoholic (?:extract|solution|tincture)\\b|(?<![а-яё])(?:спирт|этанол)(?![а-яё])|(?<![α-ω])αλκοολ|\\b(?:alcools(?! de sucre)|alcool|alcohol|alkohol|alkoholu|alkol|alcol|ethanol|ethyl alcohol|alcool ethylique|aalkolo\\w*|alkolo\\w*|etanol[oi]?|ethylalkohol|ethylalcohol|alkoholhaltig\\w*|alcoholhoudend\\w*|weingeist)\\b|アルコール|エタノール|発酵調味料|에탄올|알코올|알콜|주정",
       "explanation": {
         "en": "Contains alcohol (ethanol) of unstated origin. Alcohol from wine or dates is forbidden; for other ethanol in small, non-intoxicating amounts (as in flavourings), scholars differ (Hanafi school, MUI, MUIS allow it). Check the source.",
         "fr": "Contient de l’alcool (éthanol) d’origine non précisée. L’alcool de vin ou de datte est interdit ; pour un autre éthanol en petite quantité non enivrante (comme dans les arômes), les avis divergent (école hanafite, MUI, MUIS l’autorisent). Vérifiez l’origine.",
@@ -537,11 +537,43 @@
       }
     },
     {
-      "id": "carmine",
+      "id": "shellfish",
       "level": "doubtful",
+      "pattern": "(?<![a-z])(?:crabs?(?! ?sticks?)|crabmeat|lobsters?|mussels?|oysters?(?! ?mushrooms?)|squids?|octopus(?:es)?|calamari|clams?|scallops?|cuttlefish|langoustines?|crayfish|crawfish|prawns?|shrimps?|krill|cockles?|whelks?|abalone|sea urchins?|seafood|shellfish|crustaceans?|mollus[ck]s?|crabes?(?! ?sticks?)|homards?|moules|huitres?|calamars?|encornets?|poulpes?|pieuvres?|palourdes?|(?:coquilles?|noix) (?:de )?saint[- ]jacques|seiches?|ecrevisses?|crevettes?|bulots?|bigorneaux|fruits de mer|crustaces|mollusques|oursins?|langoustes?|krab(?:ben|bevlees)?|kreeft(?:en)?|mossel(?:en|s)?|oester(?:s|saus)?(?!zwam)|garnalen(?:pasta|saus|kroepoek)|krabsalade|(?:pijl)?inktvis(?:sen|inkt)?|calamaris?|venusschelp(?:en)?|kokkels?|sint[- ]jakobsschelp(?:en)?|zeekat|rivierkreeft(?:en)?|garna(?:al|len)|noordzeegarnalen|zeevruchten|schaaldieren|weekdieren|wulken?)(?![a-z])",
+      "explanation": {
+        "en": "Shellfish or another sea creature that is not a fish (crab, lobster, mussels, oysters, squid, shrimp): halal for most schools; the Hanafi school allows only fish (shrimp is disputed). Decide for yourself."
+      }
+    },
+    {
+      "id": "insects",
+      "level": "haram",
+      "pattern": "(?<![a-z])(?:crickets?|mealworms?|buffalo ?worms?|tenebrio molitor|alphitobius diaperinus|acheta domesticus|gryllodes sigillatus|hermetia illucens|black soldier fly|insects?(?: (?:flour|powder|protein|meal))?|edible insects?|grillons?|vers? de farine|insectes?|(?:farine|poudre|proteines?) d'insectes|krekel(?:s|meel|poeder|eiwit)?|meelworm(?:en)?|buffaloworm(?:en)?|insect(?:en)?(?:meel|eiwit|poeder)?|zwarte soldatenvlieg)(?![a-z])",
+      "explanation": {
+        "en": "Insects (crickets, mealworms): not halal in the Hanafi school (locusts are the exception)."
+      }
+    },
+    {
+      "id": "snails-frogs",
+      "level": "haram",
+      "pattern": "(?<![a-z])(?:snails?|escargots?(?! (?:aux|au|a la) (?:raisins?|chocolat|pistaches?|cannelle))|(?:wijngaard)?slak(?:ken)?|frogs?(?:'s)?(?: legs)?|(?:cuisses de )?grenouilles?|kikker(?:s|billetjes|billen)?)(?![a-z])",
+      "explanation": {
+        "en": "Snails or frogs: not halal in the Hanafi school."
+      }
+    },
+    {
+      "id": "horse",
+      "level": "doubtful",
+      "pattern": "(?<![a-z])(?:horse ?meat|horses?(?! ?radish)(?! ?chestnut)|viande (?:de )?cheval|cheval|chevaline|paard(?:en)?(?:vlees|rookvlees|worst)|paard)(?![a-z])",
+      "explanation": {
+        "en": "Horse meat: Abu Hanifa disliked it, his two students allowed it; the slaughter is not known either."
+      }
+    },
+    {
+      "id": "carmine",
+      "level": "haram",
       "pattern": "\\bcarmin[a-z]*|\\bkarmin[a-z]*|\\bkarmiini[a-z]*|\\bkarmijn[a-z]*|\\bcochenille|\\bcochineal|\\bcochinilla|\\bcocciniglia|\\bnatural red 4\\b|\\bci ?75470\\b|(?:\\b(?:e|ins(?: no\\.?)?)|(?<![a-zа-яё])е)[ .\\-–]{0,2}120\\b|\\bcolou?rs?\\s?:?\\s?120\\b|(?:(?<=\\()|(?<=, )|(?<=,))120(?=\\s*[,)])",
       "explanation": {
-        "en": "Carmine (E120), a colouring made from insects: scholars disagree.",
+        "en": "Carmine (E120), a colouring made from insects: not halal in the Hanafi school.",
         "fr": "Carmin (E120), colorant fait à partir d’insectes : avis divergents.",
         "so": "Carmine (E120), midab laga sameeyay xasharaad: culimadu way kala duwan yihiin.",
         "ps": "کارمین (E120)، رنګ چې له حشراتو څخه جوړېږي: پوهان سره اختلاف لري."
@@ -549,10 +581,10 @@
     },
     {
       "id": "carmine-cjk",
-      "level": "doubtful",
+      "level": "haram",
       "pattern": "コチニール|カルミン|胭脂虫|洋红酸|洋紅酸|코치닐|(?<![가-힣])카민|연지벌레",
       "explanation": {
-        "en": "Carmine (E120), a colouring made from insects: scholars disagree.",
+        "en": "Carmine (E120), a colouring made from insects: not halal in the Hanafi school.",
         "fr": "Carmin (E120), colorant fait à partir d’insectes : avis divergents.",
         "ja": "コチニール（カルミン酸、E120）：昆虫から作られる着色料で、学者の意見が分かれています。",
         "zh": "胭脂虫红（E120）：由昆虫制成的色素，学者意见不一。",
@@ -561,10 +593,10 @@
     },
     {
       "id": "carmine-ps",
-      "level": "doubtful",
+      "level": "haram",
       "pattern": "[کك]ارم[یيى]ن",
       "explanation": {
-        "en": "Carmine (E120), a colouring made from insects: scholars disagree.",
+        "en": "Carmine (E120), a colouring made from insects: not halal in the Hanafi school.",
         "fr": "Carmin (E120), colorant fait à partir d’insectes : avis divergents.",
         "so": "Carmine (E120), midab laga sameeyay xasharaad: culimadu way kala duwan yihiin.",
         "ps": "کارمین (E120)، رنګ چې له حشراتو څخه جوړېږي: پوهان سره اختلاف لري."
@@ -572,10 +604,10 @@
     },
     {
       "id": "carmine-ar",
-      "level": "doubtful",
+      "level": "haram",
       "pattern": "(?<![ء-يٮ-ۓەۺ-ۿݐ-ݿ])(?:(?:[وف]?(?:بال|لل|ال)|[وفب])?(?:[كک]ارم[يی]ن(?:[يی][كک])?|[كک]وت?ش[يی]?ن[يی]ل)|(?:[وف]?(?:بال|لل|ال)|[وفب])قرمز|(?:(?<![0-9a-z_ء-يٮ-ۓەۺ-ۿݐ-ݿ][ \\t])|(?<=صبغة )|(?<=صبغه )|(?<=صباغ )|(?<=ملون )|(?<=ملونة )|(?<=ملونه )|(?<=دودة )|(?<=دوده )|(?<=حشرة )|(?<=حشره )|(?<=مادة )|(?<=ماده )|(?<=صبغات )|(?<=ملونات ))قرمز)(?![ء-يٮ-ۓەۺ-ۿݐ-ݿ])",
       "explanation": {
-        "en": "Carmine (E120), a colouring made from insects: scholars disagree.",
+        "en": "Carmine (E120), a colouring made from insects: not halal in the Hanafi school.",
         "fr": "Carmin (E120), colorant fait à partir d’insectes : avis divergents.",
         "so": "Carmine (E120), midab laga sameeyay xasharaad: culimadu way kala duwan yihiin.",
         "ps": "کارمین (E120)، رنګ چې له حشراتو څخه جوړېږي: پوهان سره اختلاف لري."
@@ -629,7 +661,7 @@
     {
       "id": "animal-origin-additive",
       "level": "doubtful",
-      "pattern": "(?:\\b(?:e|ins(?: no\\.?)?)|(?<![a-zа-яё])е)[ .\\-–]{0,2}(?:471|472[a-f]?|473|474|475|476|477|481|482|483|491|492|493|494|495|570|572|631|635|904|920|921|542|422|43[0-6]|470[ab]?|1518)\\b|(?:(?<=\\()|(?<=, )|(?<=,))(?:471|472[a-f]?|473|474|475|476|477|481|482|483|491|492|493|494|495|570|572|631|635|904|920|921|542|422|43[0-6]|470[ab]?|1518)(?=\\s*[,)])|\\b(?:emulsifiers?|emulsifying agents?|stabili[sz]ers?|thickeners?|glazing agents?|anti-?caking agents?|firming agents?|humectants?)\\s?:?\\s?(?:471|472[a-f]?|473|474|475|476|477|481|482|483|491|492|493|494|495|570|572|631|635|904|920|921|542|422|43[0-6]|470[ab]?|1518)\\b|polysorbat[a-z]*|confectioner'?s glaze|resinous glaze|lac resin|\\bmono(?:-?gl[iy][cs]erid[a-z]*|[- ]*(?:(?:et|and|und|en|y|e|ve|ja|&)[- ]*)?digl[iy][cs]eri[dt][a-z]*)|stearat[a-z]*|stearoyl|stearic acid|acide stearique|stearinsaure|acido e?stearico|gl[iy][csz]erol|gl[iy][csz]erin[a-z]*|(?<![ء-ي])(?:الجليسرين|جليسرين|الغليسرين|غليسرين|الجلسرين|جلسرين)(?![ء-ي])|shellac|pancreatin\\w*|schellac?k|gomme[- ]laque|goma laca|gomma ?lacca|bone phosphate|phosphate d'os|knochenphosphat|cysteine|\\bmono[- ]*(?:(?:et|and|und|en|y|e|ve|ja|og|och|a|es|i|or|&)[- ]*)?di-?gl[iy][cs]eri[dt][a-z]*",
+      "pattern": "(?:\\b(?:e|ins(?: no\\.?)?)|(?<![a-zа-яё])е)[ .\\-–]{0,2}(?:471|472[a-f]?|473|474|475|476|477|481|482|483|491|492|493|494|495|570|572|631|635|904|920|921|542|422|43[0-6]|470[ab]?|1518|1517|478|479b|63[2-4]|640|1101|1104)\\b|(?:(?<=\\()|(?<=, )|(?<=,))(?:471|472[a-f]?|473|474|475|476|477|481|482|483|491|492|493|494|495|570|572|631|635|904|920|921|542|422|43[0-6]|470[ab]?|1518|1517|478|479b|63[2-4]|640|1101|1104)(?=\\s*[,)])|\\b(?:emulsifiers?|emulsifying agents?|stabili[sz]ers?|thickeners?|glazing agents?|anti-?caking agents?|firming agents?|humectants?)\\s?:?\\s?(?:471|472[a-f]?|473|474|475|476|477|481|482|483|491|492|493|494|495|570|572|631|635|904|920|921|542|422|43[0-6]|470[ab]?|1518|1517|478|479b|63[2-4]|640|1101|1104)\\b|polysorbat[a-z]*|confectioner'?s glaze|resinous glaze|lac resin|\\bmono(?:-?gl[iy][cs]erid[a-z]*|[- ]*(?:(?:et|and|und|en|y|e|ve|ja|&)[- ]*)?digl[iy][cs]eri[dt][a-z]*)|stearat[a-z]*|stearoyl|stearic acid|acide stearique|stearinsaure|acido e?stearico|gl[iy][csz]erol|gl[iy][csz]erin[a-z]*|(?<![ء-ي])(?:الجليسرين|جليسرين|الغليسرين|غليسرين|الجلسرين|جلسرين)(?![ء-ي])|shellac|pancreatin\\w*|schellac?k|gomme[- ]laque|goma laca|gomma ?lacca|bone phosphate|phosphate d'os|knochenphosphat|cysteine|\\bmono[- ]*(?:(?:et|and|und|en|y|e|ve|ja|og|och|a|es|i|or|&)[- ]*)?di-?gl[iy][cs]eri[dt][a-z]*|\\bglycine?\\b(?! max)",
       "explanation": {
         "en": "Additive that may be of animal origin (possibly pork) when the manufacturer does not say.",
         "fr": "Additif qui peut être d’origine animale (porc possible) si le fabricant ne précise pas.",
@@ -1110,6 +1142,21 @@
       "id": "plant-rennet-ar",
       "pattern": "(?<![ء-ي])(?:[وف]?(?:بال|لل|ال)|[وفب])?(?:[إأا]|م)نفح[ةه](?:[ \\t]*\\([ \\t]*|[ \\t]+)(?:من[ \\t]+)?(?:مصدر[ \\t]+)?(?:ال)?(?:نباتي[ةه]?|ميكروبي[ةه]?|جرثومي[ةه]?|غير[ \\t]+حيواني[ةه]?)(?![ء-ي])[ \\t]*\\)?(?![^،,;؛:\\[\\]\\n]{0,40}?(?:حيوان|عجل|عجول|بقر|خنزير|خنازير|ماعز|غنم|ضأن|حملان|(?<![ء-ي])(?:أو|او)(?![ء-ي])))",
       "why": "Arabic rennet (إنفحة, منفحة) that the label says is plant, microbial or non-animal, right after the word: \"إنفحة نباتية\", \"إنفحة (ميكروبية)\". Not when an animal source or أو (or) follows in the same item (\"إنفحة نباتية أو حيوانية\"): then the rennet stays doubtful."
+    },
+    {
+      "id": "rennet-not-pork",
+      "pattern": "(?<![a-z])(?<!pork )(?<!pig )(?:(?:animal|calf|veal|bovine|dierlijke?|kalfs?|tierisches|rinder) )?(?:rennets?|presures?|stremsel|kalfsstremsel|kalberlab|kaelberlab|kalbslab|rinderlab|tierlab|lab|labferment\\w*|cuajos?|caglio|chymosin\\w*)(?: (?:animales?|animal|de veau|de vache|bovine?|de bovin|van kalveren|van kalf))?(?: ?\\((?:animal|animale|calf|veal|veau|kalf|kalfs|dierlijk|dierlijke|bovine?|tierisch)\\))?(?![^,;\\n]{0,40}?\\b(?:pork|porc\\w*|pig\\w*|swine|varken\\w*|schwein\\w*|cerdo|maiale|suin\\w*))",
+      "why": "Rennet (rennet, presure, stremsel, Lab, cuajo, caglio, chymosin), plain or from calves or other animals, is accepted (Hanafi view, halal-finder user 2026-12-20). Rennet from pigs is never blanked, so it stays not halal. Pepsin and lipases are not rennet here and stay doubtful."
+    },
+    {
+      "id": "kosher-written",
+      "pattern": "\\b(?:kosher|casher|cacher|koosjere?) (?:gelatine?s?|gelatin|collagen|collageen|meat|beef|chicken|viande|boeuf|poulet|vlees|rundvlees|kip)\\b|\\b(?:gelatine?s?|gelatin|collagen|collageen|meat|beef|chicken|viande|boeuf|poulet|vlees|rundvlees|kip) \\((?:kosher|casher|cacher|koosjere?)\\)|\\b(?:gelatine?s?|gelatin|collagen|collageen|meat|beef|chicken|viande|boeuf|poulet|vlees|rundvlees|kip)(?: de (?:gelatine?s?|gelatin|collagen|collageen|meat|beef|chicken|viande|boeuf|poulet|vlees|rundvlees|kip))? (?:kosher|casher|cacher|koosjere?)\\b",
+      "why": "Gelatine, collagen or meat the list calls kosher: accepted (halal-finder user 2026-12-20: Muslims can eat kosher). Pork can never be kosher."
+    },
+    {
+      "id": "plant-fatty-acid-glycerides",
+      "pattern": "\\bmono[- ]*(?:(?:and|en|und|et|e|y|&)[- ]*)?di-?gl[iy][cs]eri[dt]\\w* (?:(?:d'|de )(?:acides gras|huiles|graisses) vegeta(?:ux|les)\\b|(?:of|van|von|de|des|di) (?:(?:vegetable|plant|plantaardige?|pflanzliche[nr]?|vegetales?|vegetaux|vegetali) (?:edible )?(?:fatty acids|vetzuren|speisefettsauren|fettsauren|acides gras|acidi grassi|acidos grasos|oils?|olien|vetten|fats?)\\b|(?:edible )?(?:fatty acids|vetzuren|speisefettsauren|fettsauren|acides gras|acidi grassi|acidos grasos|oils?|olien|vetten|fats?) \\((?:vegetable|plant|plantaardig\\w*|pflanzlich\\w*|vegetal\\w*)(?: origin| oorsprong| ursprungs)?\\)))(?![^,;\\n]{0,60}?\\b(?:animal\\w*|dierlijk\\w*|tierisch\\w*|animaux|animali)\\b)",
+      "why": "Mono- and diglycerides (E471) that the list says are made of vegetable fatty acids or oils (\"mono- en diglyceriden van plantaardige vetzuren\", \"mono- and diglycerides of fatty acids (vegetable)\"), unless animal fat is named next to it. halal-finder 2.1.4."
     },
     {
       "id": "plant-emulsifier",

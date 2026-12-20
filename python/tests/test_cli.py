@@ -71,7 +71,8 @@ def test_csv_tags_named_output_and_offline(tmp_path, capsys, monkeypatch):
     assert capsys.readouterr().out == ""
     with output.open(encoding="utf-8", newline="") as result:
         rows = list(csv.DictReader(result))
-    assert [row["verdict"] for row in rows] == ["doubtful", "halal_certified"]
+    # halal-finder: carmine (E120) is haram (Hanafi view, user 2026-12-20)
+    assert [row["verdict"] for row in rows] == ["haram", "halal_certified"]
     assert rows[0]["additives"] == " en:e120, "
     assert rows[0]["found"] == "e120"
 

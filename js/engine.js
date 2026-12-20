@@ -21,6 +21,19 @@
     const MARKERS = [[/^arome_(?:alcool|viande)_(\w+)$/, '$1 flavouring'], [/^levure_biere$/, "brewer's yeast"], [/^(root|birch|ginger)_beer$/, '$1 beer'], [/^(malz|ingwer|gember)_bier$/, '$1bier']];
     const flavours = RULES.flavourings.map((f) => ({ rx: new RegExp(f.pattern, 'g'), groups: [].concat(f.group) }));
     const labels = new Set(RULES.halal_labels);
+    // halal-finder 2.1.4-2.1.5 (user decisions 2026-12-20; the reasons are in python/openhalal/__init__.py):
+    // a vegetarian/vegan mark clears additives that may be of animal origin; a kosher mark clears meat, fat, gelatine,
+    // rennet and those additives; shellfish named only in allergy advice doesn't count; Hanafi view: small amounts of
+    // ethanol, shellac, rennet and cheese enzymes (never from pigs; not pepsin or lipase) are accepted.
+    const VEG_LABEL = /^(?:[a-z]{2}:)?(?!non|not|no-)[a-z-]*\b(vegan|vegetarian)\b/;
+    const KOSHER_LABEL = /kosher|casher|cacher|koosjer|pareve|parve/;
+    const KOSHER_CLEARS = ['meat', 'animal-fat', 'gelatin', 'collagen', 'rennet', 'animal-origin-additive', 'animal-origin-item', 'meat-flavouring'];
+    const ACCEPTED_ALCOHOL = new Set(['alcohol', 'alcohol-de', 'alcohol-fi', 'alcohol-ml', 'alcohol-bn', 'alcohol-hi', 'alcohol-so', 'alcohol-ar', 'alcohol-ps', 'alcohol-zh']);
+    const ADVICE = /(?:\bmay (?:also )?contain|\bcan contain|\bproduced (?:in|on)|\bmade (?:in|on) a|\bfactory (?:that|which)|\btraces? of|\bpeut contenir|\btraces? (?:eventuelles? )?(?:de|d')|\bfabrique dans|\bbevat mogelijk|\bsporen van|\bkan (?:[a-z]+ ){0,8}?bevatten|\bkann spuren|\bspuren von|\ballerg\w*(?: advice| info\w*)?\s?:)[^.;]*/g;
+    const NOT_ETHANOL = /arom|wein|wine|wijn|vin/;
+    const NOT_RENNET = /peps|lipas|porc|pork|pig|swine|varken|schwein|cerdo|maiale|suin/;
+    const SHELLAC = /shellac|schellac?k|laque|laca|lacca|\be ?904\b|glaze|lac resin/;
+    const doubtfulOf = (rs, drop) => rs.filter((r) => !(r.level === 'doubtful' && drop(r)));
 
     function normalize(text) {
       // HTML entities, then the accent map (footnote superscripts go before NFKC turns them into digits),
@@ -151,7 +164,7 @@
         additives = additives.filter((a) => !named.has(tagCode(a)));
         tags = tags.filter((t) => !named.has(tagCode(t)));
       }
-      const reasons = search(ingredients || '', additives);
+      let reasons = search(ingredients || '', additives);
       if (tags.length) {
         const t = tags.map((x) => (x.includes(':') ? x.slice(x.indexOf(':') + 1) : x).replace(/-/g, ' ')).join(', ');
         for (const r of search(t, [])) {
@@ -159,6 +172,18 @@
         }
       }
       const certified = lbl.some((l) => labels.has(String(l).toLowerCase()));
+      const low = lbl.map((l) => String(l).toLowerCase());
+      if (low.some((l) => KOSHER_LABEL.test(l))) reasons = doubtfulOf(reasons, (r) => KOSHER_CLEARS.some((p) => r.rule.startsWith(p)));
+      if (reasons.some((r) => r.rule === 'shellfish')) {
+        const text = normalize(ingredients || '');
+        const advice = [...text.matchAll(ADVICE)].map((m) => m[0]).join(' ');
+        const rest = text.replace(ADVICE, ' ');
+        reasons = reasons.filter((r) => !(r.rule === 'shellfish' && advice.includes(r.found) && !rest.includes(r.found)));
+      }
+      reasons = doubtfulOf(reasons, (r) => (ACCEPTED_ALCOHOL.has(r.rule) && !NOT_ETHANOL.test(r.found))
+        || (r.rule.startsWith('animal-origin-additive') && SHELLAC.test(r.found))
+        || (r.rule === 'rennet' && !NOT_RENNET.test(r.found)));
+      if (low.some((l) => VEG_LABEL.test(l))) reasons = doubtfulOf(reasons, (r) => r.rule.startsWith('animal-origin-additive'));
       const empty = !(ingredients || '').replace(BLANK, '') && !additives.length && !tags.length;
       const haram = reasons.filter((r) => r.level === 'haram');
       const doubtful = reasons.filter((r) => r.level === 'doubtful');

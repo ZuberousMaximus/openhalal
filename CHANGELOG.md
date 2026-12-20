@@ -1,5 +1,25 @@
 # Changelog
 
+## halal-finder branch (2026-12-20)
+
+Rulings this branch uses for Halal Finder (a family app that follows the Hanafi view where scholars differ); both
+engines implement them, and `tests/cases.json` marks the older cases whose result changed with "[halal-finder: Hanafi view]".
+
+- A vegetarian or vegan label (`en:vegetarian`, `en:vegan`, `en:v-label-vegetarian`; never `en:non-vegetarian`)
+  clears additives that may be of animal origin (E471, E481, ...).
+- A kosher or pareve label (`kosher`, `casher`, `koosjer`, `pareve`, `parve`) or "kosher gelatine" in the list
+  clears meat, fat, gelatine, collagen, rennet and those additives; alcohol, pork and other haram words still count.
+- Accepted: rennet (plain, animal or calf; never from pigs; pepsin and lipase stay doubtful), cheese enzymes,
+  shellac (E904) and ethanol of unstated origin in small amounts (flavour carriers, vanilla extract). A spirit's
+  flavouring (*rommiaromi*) and alcohol named after wine (*Weingeist*) stay doubtful.
+- New: shellfish and other sea creatures that are not fish (crab, lobster, mussels, oysters, squid, shrimp) are
+  doubtful in English, French and Dutch, unless named only in allergy advice ("may contain crustaceans");
+  insects (crickets, mealworms; not locusts), snails and frogs are haram; horse meat is doubtful.
+- Carmine (E120) is haram.
+- More codes that may be of animal origin: E478, E479b, E632-E634, E640 (and the word glycine, not *Glycine max*),
+  E1101, E1104, E1517; E1510 counts as ethanol. "Mono- and diglycerides of vegetable fatty acids" (English, Dutch,
+  German, French) is plant-based unless animal fat is named next to it.
+
 ## 0.4.3
 
 - The README shows how to check a product by its Open Food Facts barcode in Python and JavaScript, thanks to @suprio-dev (#139).

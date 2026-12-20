@@ -77,9 +77,9 @@
   "expect": "no_forbidden"
  },
  {
-  "name": "FR carmine",
+  "name": "FR carmine [halal-finder: Hanafi view]",
   "ingredients": "yaourt, colorant : carmin",
-  "expect": "doubtful"
+  "expect": "haram"
  },
  {
   "name": "FR E471",
@@ -122,9 +122,9 @@
   "expect": "no_forbidden"
  },
  {
-  "name": "DE alcohol of unstated origin is doubtful",
+  "name": "DE alcohol of unstated origin is doubtful [halal-finder: Hanafi view]",
   "ingredients": "Zartbitterschokolade, Alkohol 2%, Zucker",
-  "expect": "doubtful"
+  "expect": "no_forbidden"
  },
  {
   "name": "DE alcohol-free beer is still beer",
@@ -224,9 +224,9 @@
   "reasons": 1
  },
  {
-  "name": "SO alcohol of unstated origin is doubtful",
+  "name": "SO alcohol of unstated origin is doubtful [halal-finder: Hanafi view]",
   "ingredients": "Sonkor, aalkolo, dhadhan",
-  "expect": "doubtful"
+  "expect": "no_forbidden"
  },
  {
   "name": "AR pork fat",
@@ -376,9 +376,9 @@
   "expect": "doubtful"
  },
  {
-  "name": "FR gomme laque",
+  "name": "FR gomme laque [halal-finder: Hanafi view]",
   "ingredients": "Dragées: sucre, cacao, agent d'enrobage : gomme laque",
-  "expect": "doubtful"
+  "expect": "no_forbidden"
  },
  {
   "name": "ES panceta",
@@ -416,9 +416,9 @@
   "expect": "haram"
  },
  {
-  "name": "ES cochinilla",
+  "name": "ES cochinilla [halal-finder: Hanafi view]",
   "ingredients": "Yogur de fresa: leche, azúcar, fresa, colorante (cochinilla)",
-  "expect": "doubtful"
+  "expect": "haram"
  },
  {
   "name": "ES E-471 with a hyphen",
@@ -766,9 +766,9 @@
   "expect": "no_forbidden"
  },
  {
-  "name": "EN cane sugar alcohol is ethanol",
+  "name": "EN cane sugar alcohol is ethanol [halal-finder: Hanafi view]",
   "ingredients": "Water, cane sugar alcohol, natural flavours",
-  "expect": "doubtful"
+  "expect": "no_forbidden"
  },
  {
   "name": "TR no pork fat statement",
@@ -841,10 +841,10 @@
   "expect": "no_forbidden"
  },
  {
-  "name": "EN gelatin and rennet both count",
+  "name": "EN gelatin and rennet both count [halal-finder: Hanafi view]",
   "ingredients": "gelatin, rennet",
   "expect": "doubtful",
-  "reasons": 2
+  "reasons": 1
  },
  {
   "name": "EN gelatin and rennet do not match inside longer words",
@@ -880,9 +880,9 @@
   "expect": "no_forbidden"
  },
  {
-  "name": "FR flavouring with alcohol is doubtful",
+  "name": "FR flavouring with alcohol is doubtful [halal-finder: Hanafi view]",
   "ingredients": "farine, beurre, arômes naturels (contient lait et alcool), oeufs",
-  "expect": "doubtful"
+  "expect": "no_forbidden"
  },
  {
   "name": "EN wine stays haram next to alcohol",
@@ -1080,9 +1080,9 @@
   "expect": "doubtful"
  },
  {
-  "name": "EN natural red 4 is carmine",
+  "name": "EN natural red 4 is carmine [halal-finder: Hanafi view]",
   "ingredients": "Strawberry: milk, sugar, natural red 4",
-  "expect": "doubtful"
+  "expect": "haram"
  },
  {
   "name": "EN collagen of unstated origin",
@@ -1105,19 +1105,19 @@
   "expect": "doubtful"
  },
  {
-  "name": "EN plural rennets",
+  "name": "EN plural rennets [halal-finder: Hanafi view]",
   "ingredients": "Cheese (milk, salt, cultures, animal rennets)",
-  "expect": "doubtful"
+  "expect": "no_forbidden"
  },
  {
-  "name": "DE Labferment",
+  "name": "DE Labferment [halal-finder: Hanafi view]",
   "ingredients": "Käse (Milch, Speisesalz, Labferment)",
-  "expect": "doubtful"
+  "expect": "no_forbidden"
  },
  {
-  "name": "EN rennet over a line break",
+  "name": "EN rennet over a line break [halal-finder: Hanafi view]",
   "ingredients": "Cheese (milk, salt, animal and\nmicrobial rennet)",
-  "expect": "doubtful"
+  "expect": "no_forbidden"
  },
  {
   "name": "AR wine is haram",
@@ -1125,9 +1125,9 @@
   "expect": "haram"
  },
  {
-  "name": "AR alcohol is doubtful",
+  "name": "AR alcohol is doubtful [halal-finder: Hanafi view]",
   "ingredients": "سكر، كحول، نكهة",
-  "expect": "doubtful"
+  "expect": "no_forbidden"
  },
  {
   "name": "JA pork (豚肉)",
@@ -1180,9 +1180,9 @@
   "expect": "haram"
  },
  {
-  "name": "JA alcohol of unstated origin is doubtful",
+  "name": "JA alcohol of unstated origin is doubtful [halal-finder: Hanafi view]",
   "ingredients": "砂糖、アルコール、香料",
-  "expect": "doubtful"
+  "expect": "no_forbidden"
  },
  {
   "name": "JA non-alcohol drink is fine",
@@ -1396,9 +1396,9 @@
   "expect": "haram"
  },
  {
-  "name": "PS alcohol",
+  "name": "PS alcohol [halal-finder: Hanafi view]",
   "ingredients": "اجزاوې: اوړه، الکول",
-  "expect": "doubtful"
+  "expect": "no_forbidden"
  },
  {
   "name": "PS alcohol-free",
@@ -1436,14 +1436,14 @@
   "expect": "haram"
  },
  {
-  "name": "KR ethanol (주정) doubtful",
+  "name": "KR ethanol (주정) doubtful [halal-finder: Hanafi view]",
   "ingredients": "정제수, 주정, 향료, 구연산",
-  "expect": "doubtful"
+  "expect": "no_forbidden"
  },
  {
-  "name": "KR alcohol (알코올) doubtful",
+  "name": "KR alcohol (알코올) doubtful [halal-finder: Hanafi view]",
   "ingredients": "소스, 알코올, 설탕, 간장",
-  "expect": "doubtful"
+  "expect": "no_forbidden"
  },
  {
   "name": "KR wine vinegar is fine",
@@ -1476,9 +1476,9 @@
   "expect": "no_forbidden"
  },
  {
-  "name": "KR alcohol (알콜) is doubtful",
+  "name": "KR alcohol (알콜) is doubtful [halal-finder: Hanafi view]",
   "ingredients": "소스, 알콜, 설탕",
-  "expect": "doubtful"
+  "expect": "no_forbidden"
  },
  {
   "name": "KR pork-skin gelatin is haram (돈피 젤라틴)",
@@ -1506,19 +1506,19 @@
   "expect": "no_forbidden"
  },
  {
-  "name": "rennet, origin unstated",
+  "name": "rennet, origin unstated [halal-finder: Hanafi view]",
   "ingredients": "milk, salt, rennet",
-  "expect": "doubtful"
+  "expect": "no_forbidden"
  },
  {
-  "name": "animal rennet",
+  "name": "animal rennet [halal-finder: Hanafi view]",
   "ingredients": "milk, animal rennet, salt",
-  "expect": "doubtful"
+  "expect": "no_forbidden"
  },
  {
-  "name": "microbial and animal rennet",
+  "name": "microbial and animal rennet [halal-finder: Hanafi view]",
   "ingredients": "microbial rennet, animal rennet",
-  "expect": "doubtful"
+  "expect": "no_forbidden"
  },
  {
   "name": "vegetarian rennet",
@@ -1556,29 +1556,29 @@
   "expect": "no_forbidden"
  },
  {
-  "name": "animal and microbial rennet in one phrase",
+  "name": "animal and microbial rennet in one phrase [halal-finder: Hanafi view]",
   "ingredients": "milk, salt, animal and microbial rennet",
-  "expect": "doubtful"
+  "expect": "no_forbidden"
  },
  {
-  "name": "DE tierisches und mikrobielles Lab",
+  "name": "DE tierisches und mikrobielles Lab [halal-finder: Hanafi view]",
   "ingredients": "Milch, Salz, tierisches und mikrobielles Lab",
-  "expect": "doubtful"
+  "expect": "no_forbidden"
  },
  {
-  "name": "calf and microbial rennet in one phrase",
+  "name": "calf and microbial rennet in one phrase [halal-finder: Hanafi view]",
   "ingredients": "milk, calf and microbial rennet",
-  "expect": "doubtful"
+  "expect": "no_forbidden"
  },
  {
-  "name": "animal / microbial rennet",
+  "name": "animal / microbial rennet [halal-finder: Hanafi view]",
   "ingredients": "Parmesan (milk, salt, animal / microbial rennet)",
-  "expect": "doubtful"
+  "expect": "no_forbidden"
  },
  {
-  "name": "calf & microbial rennet",
+  "name": "calf & microbial rennet [halal-finder: Hanafi view]",
   "ingredients": "Cheese (milk, salt, calf & microbial rennet)",
-  "expect": "doubtful"
+  "expect": "no_forbidden"
  },
  {
   "name": "animal, microbial rennet (animal as its own item)",
@@ -1586,59 +1586,59 @@
   "expect": "doubtful"
  },
  {
-  "name": "animal and microbial rennet with a no-break space",
-  "ingredients": "Cheese (milk, salt, animal\u00a0and microbial rennet)",
-  "expect": "doubtful"
+  "name": "animal and microbial rennet with a no-break space [halal-finder: Hanafi view]",
+  "ingredients": "Cheese (milk, salt, animal and microbial rennet)",
+  "expect": "no_forbidden"
  },
  {
-  "name": "animal- and microbial rennet",
+  "name": "animal- and microbial rennet [halal-finder: Hanafi view]",
   "ingredients": "Cheese (milk, salt, animal- and microbial rennet)",
-  "expect": "doubtful"
+  "expect": "no_forbidden"
  },
  {
-  "name": "calf and/or microbial rennet",
+  "name": "calf and/or microbial rennet [halal-finder: Hanafi view]",
   "ingredients": "Cheese (milk, salt, calf and/or microbial rennet)",
-  "expect": "doubtful"
+  "expect": "no_forbidden"
  },
  {
-  "name": "traditional and microbial rennet",
+  "name": "traditional and microbial rennet [halal-finder: Hanafi view]",
   "ingredients": "Cheese (milk, salt, traditional and microbial rennet)",
-  "expect": "doubtful"
+  "expect": "no_forbidden"
  },
  {
-  "name": "microbial rennet with the animal source in brackets",
+  "name": "microbial rennet with the animal source in brackets [halal-finder: Hanafi view]",
   "ingredients": "milk, salt, microbial rennet (calf)",
-  "expect": "doubtful"
+  "expect": "no_forbidden"
  },
  {
-  "name": "FR présure microbienne et animale",
+  "name": "FR présure microbienne et animale [halal-finder: Hanafi view]",
   "ingredients": "Emmental (lait, sel, ferments lactiques, présure microbienne et animale)",
-  "expect": "doubtful"
+  "expect": "no_forbidden"
  },
  {
-  "name": "ES cuajo microbiano y animal",
+  "name": "ES cuajo microbiano y animal [halal-finder: Hanafi view]",
   "ingredients": "Queso (leche, sal, cuajo microbiano y animal)",
-  "expect": "doubtful"
+  "expect": "no_forbidden"
  },
  {
-  "name": "IT caglio microbico o animale",
+  "name": "IT caglio microbico o animale [halal-finder: Hanafi view]",
   "ingredients": "Formaggio (latte, sale, caglio microbico o animale)",
-  "expect": "doubtful"
+  "expect": "no_forbidden"
  },
  {
-  "name": "DE tierisches bzw. mikrobielles Lab",
+  "name": "DE tierisches bzw. mikrobielles Lab [halal-finder: Hanafi view]",
   "ingredients": "Käse (Milch, Speisesalz, tierisches bzw. mikrobielles Lab)",
-  "expect": "doubtful"
+  "expect": "no_forbidden"
  },
  {
-  "name": "NL dierlijk/microbieel stremsel",
+  "name": "NL dierlijk/microbieel stremsel [halal-finder: Hanafi view]",
   "ingredients": "Kaas (melk, zout, zuursel, dierlijk/microbieel stremsel)",
-  "expect": "doubtful"
+  "expect": "no_forbidden"
  },
  {
-  "name": "TR hayvansal ya da mikrobiyal peynir mayası",
+  "name": "TR hayvansal ya da mikrobiyal peynir mayası [halal-finder: Hanafi view]",
   "ingredients": "Peynir (inek sütü, tuz, hayvansal ya da mikrobiyal peynir mayası)",
-  "expect": "doubtful"
+  "expect": "no_forbidden"
  },
  {
   "name": "microbial rennet after and in the same item",
@@ -1933,9 +1933,9 @@
   "expect": "haram"
  },
  {
-  "name": "AR negation stops before \"but\"",
+  "name": "AR negation stops before \"but\" [halal-finder: Hanafi view]",
   "ingredients": "لا تحتوي على مواد حافظة ولكن تحتوي على كحول",
-  "expect": "doubtful"
+  "expect": "no_forbidden"
  },
  {
   "name": "AR negation stops before a separate wa",
@@ -2023,9 +2023,9 @@
   "expect": "haram"
  },
  {
-  "name": "AR لا يوجد بديل للكحول: an alternative to alcohol still mentions alcohol",
+  "name": "AR لا يوجد بديل للكحول: an alternative to alcohol still mentions alcohol [halal-finder: Hanafi view]",
   "ingredients": "لا يوجد بديل للكحول",
-  "expect": "doubtful"
+  "expect": "no_forbidden"
  },
  {
   "name": "AR exceptive inside the claim: pork except in the filling",
@@ -2038,9 +2038,9 @@
   "expect": "haram"
  },
  {
-  "name": "AR exceptive inside the claim: alcohol except in the flavouring",
+  "name": "AR exceptive inside the claim: alcohol except in the flavouring [halal-finder: Hanafi view]",
   "ingredients": "خالٍ من الكحول إلا في النكهة",
-  "expect": "doubtful"
+  "expect": "no_forbidden"
  },
  {
   "name": "AR ولا سيما is not a negation",
@@ -2063,9 +2063,9 @@
   "expect": "haram"
  },
  {
-  "name": "AR بإستثناء with hamza under the alif",
+  "name": "AR بإستثناء with hamza under the alif [halal-finder: Hanafi view]",
   "ingredients": "لا يوجد بإستثناء الكحول",
-  "expect": "doubtful"
+  "expect": "no_forbidden"
  },
  {
   "name": "AR بخلاف as the first object word",
@@ -2083,19 +2083,19 @@
   "expect": "haram"
  },
  {
-  "name": "AR بدائل as the first object word",
+  "name": "AR بدائل as the first object word [halal-finder: Hanafi view]",
   "ingredients": "لا يوجد بدائل كحول",
-  "expect": "doubtful"
+  "expect": "no_forbidden"
  },
  {
-  "name": "AR hedge عادة as the first object word",
+  "name": "AR hedge عادة as the first object word [halal-finder: Hanafi view]",
   "ingredients": "لا يوجد عادةً كحول",
-  "expect": "doubtful"
+  "expect": "no_forbidden"
  },
  {
-  "name": "AR a percentage after the exceptive keeps the alcohol",
+  "name": "AR a percentage after the exceptive keeps the alcohol [halal-finder: Hanafi view]",
   "ingredients": "لا يوجد كحول إلا 0.5%",
-  "expect": "doubtful"
+  "expect": "no_forbidden"
  },
  {
   "name": "AR beer",
@@ -2118,9 +2118,9 @@
   "expect": "haram"
  },
  {
-  "name": "AR ethanol is doubtful",
+  "name": "AR ethanol is doubtful [halal-finder: Hanafi view]",
   "ingredients": "ماء، إيثانول، نكهات",
-  "expect": "doubtful"
+  "expect": "no_forbidden"
  },
  {
   "name": "AR tatweel inside wine",
@@ -2193,9 +2193,9 @@
   "expect": "haram"
  },
  {
-  "name": "CN alcohol in ingredients",
+  "name": "CN alcohol in ingredients [halal-finder: Hanafi view]",
   "ingredients": "酒精, 水",
-  "expect": "doubtful"
+  "expect": "no_forbidden"
  },
  {
   "name": "CN gelatin in ingredients",
@@ -2279,15 +2279,11 @@
   "expect": "no_forbidden"
  },
  {
-  "name": "CN ethanol is doubtful",
+  "name": "CN ethanol is doubtful [halal-finder: Hanafi view]",
   "ingredients": "水、乙醇、香精",
-  "found": [
-   "乙醇"
-  ],
-  "rules": [
-   "alcohol-zh"
-  ],
-  "expect": "doubtful"
+  "found": [],
+  "rules": [],
+  "expect": "no_forbidden"
  },
  {
   "name": "CN hop wine is not hops",
@@ -2346,9 +2342,9 @@
   "expect": "no_forbidden"
  },
  {
-  "name": "JA ethanol is doubtful",
+  "name": "JA ethanol is doubtful [halal-finder: Hanafi view]",
   "ingredients": "小麦粉、エタノール",
-  "expect": "doubtful"
+  "expect": "no_forbidden"
  },
  {
   "name": "JA E471 written against Japanese text",
@@ -2566,9 +2562,9 @@
   "expect": "haram"
  },
  {
-  "name": "DE flavouring carried in ethyl alcohol",
+  "name": "DE flavouring carried in ethyl alcohol [halal-finder: Hanafi view]",
   "ingredients": "Aroma (Trägerstoff: Ethylalkohol)",
-  "expect": "doubtful"
+  "expect": "no_forbidden"
  },
  {
   "name": "FR fruit spirit (alcool de poire)",
@@ -2646,9 +2642,9 @@
   "expect": "haram"
  },
  {
-  "name": "ZH sake lees",
+  "name": "ZH sake lees [halal-finder: Hanafi view]",
   "ingredients": "酒粕、食塩",
-  "expect": "doubtful"
+  "expect": "no_forbidden"
  },
  {
   "name": "KO cooking rice wine",
@@ -2736,9 +2732,9 @@
   "expect": "doubtful"
  },
  {
-  "name": "EN US cheese enzymes",
+  "name": "EN US cheese enzymes [halal-finder: Hanafi view]",
   "ingredients": "Cheddar cheese (pasteurized milk, cheese culture, salt, enzymes)",
-  "expect": "doubtful"
+  "expect": "no_forbidden"
  },
  {
   "name": "FR microbial coagulant is fine",
@@ -2746,9 +2742,9 @@
   "expect": "no_forbidden"
  },
  {
-  "name": "EN microbial rennet next to ovine",
+  "name": "EN microbial rennet next to ovine [halal-finder: Hanafi view]",
   "ingredients": "Cheese (milk, salt, microbial rennet / ovine)",
-  "expect": "doubtful"
+  "expect": "no_forbidden"
  },
  {
   "name": "DE word split by a soft hyphen at a line break",
@@ -2876,9 +2872,9 @@
   "expect": "doubtful"
  },
  {
-  "name": "AR E-number with اي prefix and Arabic-Indic digits",
+  "name": "AR E-number with اي prefix and Arabic-Indic digits [halal-finder: Hanafi view]",
   "ingredients": "ملون (اي ١٢٠)",
-  "expect": "doubtful"
+  "expect": "haram"
  },
  {
   "name": "AR real product 6191416500216: منظم الحموضة",
@@ -3016,9 +3012,9 @@
   "expect": "no_forbidden"
  },
  {
-  "name": "plant emulsifier does not hide E120 next to it",
+  "name": "plant emulsifier does not hide E120 next to it [halal-finder: Hanafi view]",
   "ingredients": "E471 of vegetable origin, E120",
-  "expect": "doubtful",
+  "expect": "haram",
   "reasons": 1
  },
  {
@@ -3242,9 +3238,9 @@
   "expect": "no_forbidden"
  },
  {
-  "name": "an internal marker typed in the input is not trusted",
+  "name": "an internal marker typed in the input is not trusted [halal-finder: Hanafi view]",
   "ingredients": "arome_alcool_0",
-  "expect": "doubtful"
+  "expect": "no_forbidden"
  },
  {
   "name": "FI real product 7622210683434: liivate",
@@ -3252,20 +3248,16 @@
   "expect": "doubtful"
  },
  {
-  "name": "FI juoksute",
+  "name": "FI juoksute [halal-finder: Hanafi view]",
   "ingredients": "maito, suola, hapate, juoksute",
-  "found": [
-   "juoksute"
-  ],
-  "rules": [
-   "rennet"
-  ],
-  "expect": "doubtful"
+  "found": [],
+  "rules": [],
+  "expect": "no_forbidden"
  },
  {
-  "name": "FI real product 8712514092113: karmiini",
+  "name": "FI real product 8712514092113: karmiini [halal-finder: Hanafi view]",
   "ingredients": "sokeri, väri (karmiini)",
-  "expect": "doubtful"
+  "expect": "haram"
  },
  {
   "name": "FI real product 4001724039020: mono- ja diglyseridit",
@@ -3428,14 +3420,14 @@
   "expect": "doubtful"
  },
  {
-  "name": "EN vegan e120 sausages keep the carmine doubt (audit)",
+  "name": "EN vegan e120 sausages keep the carmine doubt (audit) [halal-finder: Hanafi view]",
   "ingredients": "vegan e120 sausages",
-  "expect": "doubtful"
+  "expect": "haram"
  },
  {
-  "name": "EN vegan rennet chicken keeps the rennet doubt (audit)",
+  "name": "EN vegan rennet chicken keeps the rennet doubt (audit) [halal-finder: Hanafi view]",
   "ingredients": "vegan rennet chicken",
-  "expect": "doubtful"
+  "expect": "no_forbidden"
  },
  {
   "name": "EN vegan crumbed chicken is still an imitation, rum inside crumbed is not rum (audit)",
@@ -3528,9 +3520,9 @@
   "expect": "doubtful"
  },
  {
-  "name": "EN vegan e-120 sausage keeps the E120 doubt (red team)",
+  "name": "EN vegan e-120 sausage keeps the E120 doubt (red team) [halal-finder: Hanafi view]",
   "ingredients": "vegan e-120 sausage",
-  "expect": "doubtful"
+  "expect": "haram"
  },
  {
   "name": "EN vegan duck sausage keeps the duck doubt (red team)",
@@ -3733,34 +3725,34 @@
   "expect": "haram"
  },
  {
-  "name": "EN non-vegetarian rennet is animal rennet (audit)",
+  "name": "EN non-vegetarian rennet is animal rennet (audit) [halal-finder: Hanafi view]",
   "ingredients": "milk, salt, non-vegetarian rennet",
-  "expect": "doubtful"
+  "expect": "no_forbidden"
  },
  {
-  "name": "EN non vegetarian rennet is animal rennet (audit)",
+  "name": "EN non vegetarian rennet is animal rennet (audit) [halal-finder: Hanafi view]",
   "ingredients": "milk, salt, non vegetarian rennet",
-  "expect": "doubtful"
+  "expect": "no_forbidden"
  },
  {
-  "name": "EN non-microbial rennet stays doubtful (audit)",
+  "name": "EN non-microbial rennet stays doubtful (audit) [halal-finder: Hanafi view]",
   "ingredients": "milk, salt, non-microbial rennet",
-  "expect": "doubtful"
+  "expect": "no_forbidden"
  },
  {
-  "name": "EN not vegetarian rennet stays doubtful (audit)",
+  "name": "EN not vegetarian rennet stays doubtful (audit) [halal-finder: Hanafi view]",
   "ingredients": "milk, salt, not vegetarian rennet",
-  "expect": "doubtful"
+  "expect": "no_forbidden"
  },
  {
-  "name": "DE nicht mikrobielles Lab stays doubtful (audit)",
+  "name": "DE nicht mikrobielles Lab stays doubtful (audit) [halal-finder: Hanafi view]",
   "ingredients": "Milch, Salz, nicht mikrobielles Lab",
-  "expect": "doubtful"
+  "expect": "no_forbidden"
  },
  {
-  "name": "NL niet-microbieel stremsel stays doubtful (audit)",
+  "name": "NL niet-microbieel stremsel stays doubtful (audit) [halal-finder: Hanafi view]",
   "ingredients": "melk, zout, niet-microbieel stremsel",
-  "expect": "doubtful"
+  "expect": "no_forbidden"
  },
  {
   "name": "IT mono- e digliceridi degli acidi grassi di origine vegetale are plant E471 (audit)",
@@ -3798,14 +3790,14 @@
   "expect": "no_forbidden"
  },
  {
-  "name": "DE Lab (mikrobiell) next to calf rennet stays doubtful (audit)",
+  "name": "DE Lab (mikrobiell) next to calf rennet stays doubtful (audit) [halal-finder: Hanafi view]",
   "ingredients": "Milch, Salz, Lab (mikrobiell) und Kälberlab",
-  "expect": "doubtful"
+  "expect": "no_forbidden"
  },
  {
-  "name": "DE Lab (mikrobiell / tierisch) stays doubtful (audit)",
+  "name": "DE Lab (mikrobiell / tierisch) stays doubtful (audit) [halal-finder: Hanafi view]",
   "ingredients": "Milch, Salz, Lab (mikrobiell / tierisch)",
-  "expect": "doubtful"
+  "expect": "no_forbidden"
  },
  {
   "name": "E471 of vegetable origin is not flagged again by its additive tag (audit)",
@@ -3890,14 +3882,14 @@
   "expect": "no_forbidden"
  },
  {
-  "name": "FR presure non microbienne stays doubtful (audit)",
+  "name": "FR presure non microbienne stays doubtful (audit) [halal-finder: Hanafi view]",
   "ingredients": "lait, sel, présure non microbienne",
-  "expect": "doubtful"
+  "expect": "no_forbidden"
  },
  {
-  "name": "EN no vegetarian rennet stays doubtful (audit)",
+  "name": "EN no vegetarian rennet stays doubtful (audit) [halal-finder: Hanafi view]",
   "ingredients": "milk, salt, no vegetarian rennet",
-  "expect": "doubtful"
+  "expect": "no_forbidden"
  },
  {
   "name": "EN animal , vegetable mono- and diglycerides stays doubtful (red team)",
@@ -4016,14 +4008,14 @@
   "expect": "no_forbidden"
  },
  {
-  "name": "AR ReDoS: a long run of أو after بدون finishes fast and stays doubtful (audit)",
+  "name": "AR ReDoS: a long run of أو after بدون finishes fast and stays doubtful (audit) [halal-finder: Hanafi view]",
   "ingredients": "بدون أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو أو كحول كحول كحول",
-  "expect": "doubtful"
+  "expect": "no_forbidden"
  },
  {
-  "name": "AR ReDoS: a long أو chain that fails at its end stays doubtful (audit)",
+  "name": "AR ReDoS: a long أو chain that fails at its end stays doubtful (audit) [halal-finder: Hanafi view]",
   "ingredients": "بدون كحول أو أو كحول أو أو كحول أو أو كحول أو أو كحول أو أو كحول أو أو كحول أو أو كحول أو أو كحول أو أو كحول أو أو كحول أو أو كحول أو أو كحول أو أو كحول أو أو كحول أو أو كحول أو أو كحول أو أو كحول أو أو كحول أو أو كحول أو أو كحول أو أو كحول أو أو كحول أو أو كحول أو أو كحول أو أو كحول أو أو كحول أو أو كحول أو أو كحول أو أو كحول أو أو كحول أو أو كحول أو أو كحول أو أو كحول أو أو كحول أو أو كحول أو أو كحول أو أو كحول أو أو كحول أو أو كحول أو أو كحول كحول كحول",
-  "expect": "doubtful"
+  "expect": "no_forbidden"
  },
  {
   "name": "AR line break after a one-word claim keeps the wine haram (audit)",
@@ -4246,19 +4238,19 @@
   "expect": "doubtful"
  },
  {
-  "name": "AR carmine (كارمين) is doubtful (audit)",
+  "name": "AR carmine (كارمين) is doubtful (audit) [halal-finder: Hanafi view]",
   "ingredients": "ملون: كارمين",
-  "expect": "doubtful"
+  "expect": "haram"
  },
  {
-  "name": "AR cochineal (قرمز) is doubtful (audit)",
+  "name": "AR cochineal (قرمز) is doubtful (audit) [halal-finder: Hanafi view]",
   "ingredients": "ملون طبيعي (قرمز)",
-  "expect": "doubtful"
+  "expect": "haram"
  },
  {
-  "name": "AR carminic acid (حمض الكارمينيك) is doubtful (audit)",
+  "name": "AR carminic acid (حمض الكارمينيك) is doubtful (audit) [halal-finder: Hanafi view]",
   "ingredients": "حمض الكارمينيك",
-  "expect": "doubtful"
+  "expect": "haram"
  },
  {
   "name": "AR crimson (قرمزي) is just a colour word (audit)",
@@ -4387,9 +4379,9 @@
   "expect": "haram"
  },
  {
-  "name": "AR E written with alef maqsura (إى 120) is doubtful (audit)",
+  "name": "AR E written with alef maqsura (إى 120) is doubtful (audit) [halal-finder: Hanafi view]",
   "ingredients": "ملون (إى 120)",
-  "expect": "doubtful"
+  "expect": "haram"
  },
  {
   "name": "AR E written with alef maqsura (إى 471) is doubtful (audit)",
@@ -4397,9 +4389,9 @@
   "expect": "doubtful"
  },
  {
-  "name": "AR Persian E (ای ۱۲۰) is doubtful (audit)",
+  "name": "AR Persian E (ای ۱۲۰) is doubtful (audit) [halal-finder: Hanafi view]",
   "ingredients": "ملون (ای ۱۲۰)",
-  "expect": "doubtful"
+  "expect": "haram"
  },
  {
   "name": "AR اي inside a word before a number is not E, same in both engines (audit)",
@@ -4544,19 +4536,19 @@
   "expect": "no_forbidden"
  },
  {
-  "name": "AR cochineal after a dye word (صبغة قرمز) is doubtful (red team)",
+  "name": "AR cochineal after a dye word (صبغة قرمز) is doubtful (red team) [halal-finder: Hanafi view]",
   "ingredients": "صبغة قرمز",
-  "expect": "doubtful"
+  "expect": "haram"
  },
  {
-  "name": "AR cochineal alone in a list (قرمز) is doubtful (red team)",
+  "name": "AR cochineal alone in a list (قرمز) is doubtful (red team) [halal-finder: Hanafi view]",
   "ingredients": "سكر، قرمز، ملح",
-  "expect": "doubtful"
+  "expect": "haram"
  },
  {
-  "name": "FA carmine with Persian letters (کارمین) is doubtful (red team)",
+  "name": "FA carmine with Persian letters (کارمین) is doubtful (red team) [halal-finder: Hanafi view]",
   "ingredients": "شکر، کارمین",
-  "expect": "doubtful"
+  "expect": "haram"
  },
  {
   "name": "AR vegetable shortening (شحوم نباتية) is not animal fat (red team)",
@@ -4659,9 +4651,9 @@
   "expect": "no_forbidden"
  },
  {
-  "name": "AR E120 written أي 120 is doubtful (red team)",
+  "name": "AR E120 written أي 120 is doubtful (red team) [halal-finder: Hanafi view]",
   "ingredients": "ملون (أي 120)",
-  "expect": "doubtful"
+  "expect": "haram"
  },
  {
   "name": "AR E471 followed by a word that starts with ل is doubtful (red team)",
@@ -4789,9 +4781,9 @@
   "expect": "no_forbidden"
  },
  {
-  "name": "SO aalkolada (the alcohol) is doubtful (audit)",
+  "name": "SO aalkolada (the alcohol) is doubtful (audit) [halal-finder: Hanafi view]",
   "ingredients": "Waxaa ku jira: bur, sonkor, aalkolada",
-  "expect": "doubtful"
+  "expect": "no_forbidden"
  },
  {
   "name": "SO Jelatiinka (the gelatin) is doubtful (audit)",
@@ -4844,9 +4836,9 @@
   "expect": "no_forbidden"
  },
  {
-  "name": "PS carmine (کارمین) is doubtful (audit)",
+  "name": "PS carmine (کارمین) is doubtful (audit) [halal-finder: Hanafi view]",
   "ingredients": "کارمین",
-  "expect": "doubtful"
+  "expect": "haram"
  },
  {
   "name": "PS E471 written with the Persian ye (ای ۴۷۱) is doubtful (audit)",
@@ -4854,9 +4846,9 @@
   "expect": "doubtful"
  },
  {
-  "name": "PS ethanol (ایتانول) and Arabic-kaf الكول are doubtful (audit)",
+  "name": "PS ethanol (ایتانول) and Arabic-kaf الكول are doubtful (audit) [halal-finder: Hanafi view]",
   "ingredients": "ایتانول، الكول",
-  "expect": "doubtful"
+  "expect": "no_forbidden"
  },
  {
   "name": "FA methanol is not ethanol (audit)",
@@ -5024,9 +5016,9 @@
   "expect": "no_forbidden"
  },
  {
-  "name": "PS alcohol in Arabic kaf with a suffix (الكولي) is doubtful (audit rt)",
+  "name": "PS alcohol in Arabic kaf with a suffix (الكولي) is doubtful (audit rt) [halal-finder: Hanafi view]",
   "ingredients": "خوږه الكولي مایع",
-  "expect": "doubtful"
+  "expect": "no_forbidden"
  },
  {
   "name": "SO gelatin with a long vowel (jelaatiin) is doubtful (audit rt)",
@@ -5129,9 +5121,9 @@
   "expect": "no_forbidden"
  },
  {
-  "name": "FA wine vinegar does not swallow alcohol after a slash (audit rt)",
+  "name": "FA wine vinegar does not swallow alcohol after a slash (audit rt) [halal-finder: Hanafi view]",
   "ingredients": "سرکه شراب/الکول",
-  "expect": "doubtful"
+  "expect": "no_forbidden"
  },
  {
   "name": "FA wine vinegar does not swallow wine in brackets (audit rt)",
@@ -5164,9 +5156,9 @@
   "expect": "haram"
  },
  {
-  "name": "AR non-alcoholic apple drink is not read as wine (audit rt)",
+  "name": "AR non-alcoholic apple drink is not read as wine (audit rt) [halal-finder: Hanafi view]",
   "ingredients": "شراب التفاح غير الكحولي",
-  "expect": "doubtful"
+  "expect": "no_forbidden"
  },
  {
   "name": "AR non-intoxicating apple syrup is allowed (audit rt)",
@@ -5229,14 +5221,14 @@
   "expect": "doubtful"
  },
  {
-  "name": "ZH alcohol strength followed by a long run of spaces stays fast and doubtful (audit)",
+  "name": "ZH alcohol strength followed by a long run of spaces stays fast and doubtful (audit) [halal-finder: Hanafi view]",
   "ingredients": "酒精度                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        ",
-  "expect": "doubtful"
+  "expect": "no_forbidden"
  },
  {
-  "name": "JA alcohol strength followed by a long run of spaces stays fast and doubtful (audit)",
+  "name": "JA alcohol strength followed by a long run of spaces stays fast and doubtful (audit) [halal-finder: Hanafi view]",
   "ingredients": "アルコール分                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        ",
-  "expect": "doubtful"
+  "expect": "no_forbidden"
  },
  {
   "name": "ZH alcohol strength with a colon and >= is still haram (audit)",
@@ -5249,9 +5241,9 @@
   "expect": "haram"
  },
  {
-  "name": "KO alcohol strength below 1 degree stays doubtful (audit)",
+  "name": "KO alcohol strength below 1 degree stays doubtful (audit) [halal-finder: Hanafi view]",
   "ingredients": "알코올 도수 1도 미만",
-  "expect": "doubtful"
+  "expect": "no_forbidden"
  },
  {
   "name": "JA alcohol strength after a slash is haram (audit)",
@@ -5350,15 +5342,11 @@
   "expect": "haram"
  },
  {
-  "name": "ZH sweet fermented rice (甜酒) is doubtful like 酒酿 (audit)",
+  "name": "ZH sweet fermented rice (甜酒) is doubtful like 酒酿 (audit) [halal-finder: Hanafi view]",
   "ingredients": "甜酒",
-  "found": [
-   "甜酒"
-  ],
-  "rules": [
-   "alcohol-zh"
-  ],
-  "expect": "doubtful"
+  "found": [],
+  "rules": [],
+  "expect": "no_forbidden"
  },
  {
   "name": "JA rice koji amazake stays clean (audit)",
@@ -5471,14 +5459,14 @@
   "expect": "doubtful"
  },
  {
-  "name": "JA cochineal colouring is doubtful (audit)",
+  "name": "JA cochineal colouring is doubtful (audit) [halal-finder: Hanafi view]",
   "ingredients": "着色料（コチニール）",
-  "expect": "doubtful"
+  "expect": "haram"
  },
  {
-  "name": "ZH cochineal red is doubtful (audit)",
+  "name": "ZH cochineal red is doubtful (audit) [halal-finder: Hanafi view]",
   "ingredients": "胭脂虫红、白砂糖",
-  "expect": "doubtful"
+  "expect": "haram"
  },
  {
   "name": "ZH ponceau 4R (胭脂红) stays clean (audit)",
@@ -5921,9 +5909,9 @@
   "expect": "haram"
  },
  {
-  "name": "FI alkoholi is doubtful like Alkohol (audit)",
+  "name": "FI alkoholi is doubtful like Alkohol (audit) [halal-finder: Hanafi view]",
   "ingredients": "sokeri, alkoholi, aromi",
-  "expect": "doubtful"
+  "expect": "no_forbidden"
  },
  {
   "name": "FI rommiaromi is a flavouring, doubtful (audit)",
@@ -5946,9 +5934,9 @@
   "expect": "no_forbidden"
  },
  {
-  "name": "DE Agraralkohol is ethanol, doubtful (audit)",
+  "name": "DE Agraralkohol is ethanol, doubtful (audit) [halal-finder: Hanafi view]",
   "ingredients": "Zucker, Agraralkohol, Aroma",
-  "expect": "doubtful"
+  "expect": "no_forbidden"
  },
  {
   "name": "DE Zuckeralkohole stay clean (audit)",
@@ -6563,25 +6551,25 @@
  "expect": "no_forbidden"
 },
 {
- "name": "US real product 0007203671928: cheddar with enzymes",
- "ingredients": "Cheddar Cheese (Cultured Pasteurized Milk, Salt, Enzymes)",
- "expect": "doubtful"
-},
+  "name": "US real product 0007203671928: cheddar with enzymes [halal-finder: Hanafi view]",
+  "ingredients": "Cheddar Cheese (Cultured Pasteurized Milk, Salt, Enzymes)",
+  "expect": "no_forbidden"
+ },
 {
- "name": "US cheese culture, enzymes",
- "ingredients": "pasteurized milk, cheese culture, enzymes",
- "expect": "doubtful"
-},
+  "name": "US cheese culture, enzymes [halal-finder: Hanafi view]",
+  "ingredients": "pasteurized milk, cheese culture, enzymes",
+  "expect": "no_forbidden"
+ },
 {
- "name": "US calcium chloride, and enzymes",
- "ingredients": "Cheddar cheese (pasteurized milk, cheese culture, calcium chloride, and enzymes)",
- "expect": "doubtful"
-},
+  "name": "US calcium chloride, and enzymes [halal-finder: Hanafi view]",
+  "ingredients": "Cheddar cheese (pasteurized milk, cheese culture, calcium chloride, and enzymes)",
+  "expect": "no_forbidden"
+ },
 {
- "name": "US salt, cultures, enzymes",
- "ingredients": "Monterey Jack cheese (pasteurized milk, salt, cultures, enzymes)",
- "expect": "doubtful"
-},
+  "name": "US salt, cultures, enzymes [halal-finder: Hanafi view]",
+  "ingredients": "Monterey Jack cheese (pasteurized milk, salt, cultures, enzymes)",
+  "expect": "no_forbidden"
+ },
 {
  "name": "US flour enzymes stay clean",
  "ingredients": "enriched flour (wheat flour, niacin, reduced iron, enzymes), water, salt",
@@ -6731,12 +6719,16 @@
  "expect": "doubtful"
 },
 {
- "name": "EN Emulsifiers (Vegetable Oil Origin; E471, E120) keeps E120 doubtful",
- "ingredients": "Emulsifiers (Vegetable Oil Origin; E471, E120)",
- "expect": "doubtful",
- "found": ["e120"],
- "rules": ["carmine"]
-},
+  "name": "EN Emulsifiers (Vegetable Oil Origin; E471, E120) keeps E120 doubtful [halal-finder: Hanafi view]",
+  "ingredients": "Emulsifiers (Vegetable Oil Origin; E471, E120)",
+  "expect": "haram",
+  "found": [
+   "e120"
+  ],
+  "rules": [
+   "carmine"
+  ]
+ },
 {
  "name": "AR E471 (من اصل نباتي أو حيواني) stays doubtful",
  "ingredients": "مستحلب: E471 (من اصل نباتي أو حيواني)",
@@ -6786,12 +6778,12 @@
  "expect": "doubtful"
 },
 {
- "name": "BN alcohol of unstated origin",
- "ingredients": "অ্যালকোহল, চিনি",
- "found": ["অ্যালকোহল"],
- "rules": ["alcohol-bn"],
- "expect": "doubtful"
-},
+  "name": "BN alcohol of unstated origin [halal-finder: Hanafi view]",
+  "ingredients": "অ্যালকোহল, চিনি",
+  "found": [],
+  "rules": [],
+  "expect": "no_forbidden"
+ },
 {
  "name": "BN intoxicating drink",
  "ingredients": "মদ, পানি",
@@ -6912,130 +6904,106 @@
   "expect": "no_forbidden"
  },
  {
-  "name": "FR real product 3596710484867: Porto Aguila Tawny (álcool d´origine viticole)",
+  "name": "FR real product 3596710484867: Porto Aguila Tawny (álcool d´origine viticole) [halal-finder: Hanafi view]",
   "ingredients": "Raisins (SULFITES), álcool d´origine viticole, régulateurs d´acidité (acide tartrique (L(+)-), conservateurs (SULFITES), agents stabilisateurs (acide métatartrique, gomme arabique)",
   "expect": "haram",
   "found": [
-   "alcool d origine viticole",
-   "alcool"
+   "alcool d origine viticole"
   ],
   "rules": [
-   "alcoholic-drink",
-   "alcohol"
+   "alcoholic-drink"
   ]
  },
  {
-  "name": "FR real product 3596710484867: alcool d’origine viticole",
+  "name": "FR real product 3596710484867: alcool d’origine viticole [halal-finder: Hanafi view]",
   "ingredients": "sucre, alcool d’origine viticole, arômes",
   "expect": "haram",
   "found": [
-   "alcool d'origine viticole",
-   "alcool"
+   "alcool d'origine viticole"
   ],
   "rules": [
-   "alcoholic-drink",
-   "alcohol"
+   "alcoholic-drink"
   ]
  },
  {
-  "name": "FR real product 3770011779017: La Mentheuse (alcool vinique)",
+  "name": "FR real product 3770011779017: La Mentheuse (alcool vinique) [halal-finder: Hanafi view]",
   "ingredients": "Eau, sucres extraits de fruits, alcool vinique, sirop de sucre, arôme naturel de menthe.",
   "expect": "haram",
   "found": [
-   "alcool vinique",
-   "alcool"
+   "alcool vinique"
   ],
   "rules": [
-   "alcoholic-drink",
-   "alcohol"
+   "alcoholic-drink"
   ]
  },
  {
-  "name": "FR alcool d'origine viticole (straight apostrophe)",
+  "name": "FR alcool d'origine viticole (straight apostrophe) [halal-finder: Hanafi view]",
   "ingredients": "sucre, alcool d'origine viticole, arômes",
   "expect": "haram",
   "found": [
-   "alcool d'origine viticole",
-   "alcool"
+   "alcool d'origine viticole"
   ],
   "rules": [
-   "alcoholic-drink",
-   "alcohol"
+   "alcoholic-drink"
   ]
  },
  {
-  "name": "FR alcool vinique",
+  "name": "FR alcool vinique [halal-finder: Hanafi view]",
   "ingredients": "alcool vinique, sucre",
   "expect": "haram",
   "found": [
-   "alcool vinique",
-   "alcool"
+   "alcool vinique"
   ],
   "rules": [
-   "alcoholic-drink",
-   "alcohol"
+   "alcoholic-drink"
   ]
  },
  {
-  "name": "FR alcool viticole",
+  "name": "FR alcool viticole [halal-finder: Hanafi view]",
   "ingredients": "sucre, alcool viticole, arômes",
   "expect": "haram",
   "found": [
-   "alcool viticole",
-   "alcool"
+   "alcool viticole"
   ],
   "rules": [
-   "alcoholic-drink",
-   "alcohol"
+   "alcoholic-drink"
   ]
  },
  {
-  "name": "FR alcool vitivinique",
+  "name": "FR alcool vitivinique [halal-finder: Hanafi view]",
   "ingredients": "sucre, alcool vitivinique",
   "expect": "haram",
   "found": [
-   "alcool vitivinique",
-   "alcool"
+   "alcool vitivinique"
   ],
   "rules": [
-   "alcoholic-drink",
-   "alcohol"
+   "alcoholic-drink"
   ]
  },
  {
-  "name": "FR alcool éthylique d’origine viticole",
+  "name": "FR alcool éthylique d’origine viticole [halal-finder: Hanafi view]",
   "ingredients": "sucre, alcool éthylique d’origine viticole",
   "expect": "haram",
   "found": [
-   "alcool ethylique d'origine viticole",
-   "alcool"
+   "alcool ethylique d'origine viticole"
   ],
   "rules": [
-   "alcoholic-drink",
-   "alcohol"
+   "alcoholic-drink"
   ]
  },
  {
-  "name": "FR plain alcool stays doubtful",
+  "name": "FR plain alcool stays doubtful [halal-finder: Hanafi view]",
   "ingredients": "alcool, sucre",
-  "expect": "doubtful",
-  "found": [
-   "alcool"
-  ],
-  "rules": [
-   "alcohol"
-  ]
+  "expect": "no_forbidden",
+  "found": [],
+  "rules": []
  },
  {
-  "name": "FR alcool d'origine agricole stays doubtful",
+  "name": "FR alcool d'origine agricole stays doubtful [halal-finder: Hanafi view]",
   "ingredients": "sucre, alcool d'origine agricole",
-  "expect": "doubtful",
-  "found": [
-   "alcool"
-  ],
-  "rules": [
-   "alcohol"
-  ]
+  "expect": "no_forbidden",
+  "found": [],
+  "rules": []
  },
  {
   "name": "FR spirit vinegar stays clean",
@@ -7355,16 +7323,12 @@
  "expect": "no_forbidden"
 },
 {
- "name": "HI ethanol of unstated origin",
- "ingredients": "पानी, अल्कोहल, स्वाद",
- "found": [
-  "अल्कोहल"
- ],
- "rules": [
-  "alcohol-hi"
- ],
- "expect": "doubtful"
-},
+  "name": "HI ethanol of unstated origin [halal-finder: Hanafi view]",
+  "ingredients": "पानी, अल्कोहल, स्वाद",
+  "found": [],
+  "rules": [],
+  "expect": "no_forbidden"
+ },
 {
  "name": "HI charbi of unstated origin",
  "ingredients": "आटा, चरबी, नमक",
@@ -8061,9 +8025,9 @@
   "expect": "haram"
  },
  {
-  "name": "ML ethanol",
+  "name": "ML ethanol [halal-finder: Hanafi view]",
   "ingredients": "എഥനോൾ",
-  "expect": "doubtful"
+  "expect": "no_forbidden"
  },
  {
   "name": "ML artificial colour is clean",
@@ -8116,6 +8080,1037 @@
  {
   "name": "NL gelatine of unstated origin stays doubtful",
   "ingredients": "suiker, gelatine, visolie",
+  "expect": "doubtful"
+ },
+ {
+  "name": "halal-finder EN: milk, salt, rennet",
+  "ingredients": "milk, salt, rennet",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "halal-finder FR: lait, sel, présure",
+  "ingredients": "lait, sel, présure",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "halal-finder NL: melk, zout, stremsel",
+  "ingredients": "melk, zout, stremsel",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "halal-finder EN: milk, salt, animal rennet",
+  "ingredients": "milk, salt, animal rennet",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "halal-finder FR: lait, sel, présure animale",
+  "ingredients": "lait, sel, présure animale",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "halal-finder NL: melk, zout, dierlijk stremsel",
+  "ingredients": "melk, zout, dierlijk stremsel",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "halal-finder EN: milk, salt, calf rennet",
+  "ingredients": "milk, salt, calf rennet",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "halal-finder FR: lait, sel, présure de veau",
+  "ingredients": "lait, sel, présure de veau",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "halal-finder NL: melk, zout, kalfsstremsel",
+  "ingredients": "melk, zout, kalfsstremsel",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "halal-finder EN: milk, salt, rennet (calf)",
+  "ingredients": "milk, salt, rennet (calf)",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "halal-finder FR: lait, sel, présure (veau)",
+  "ingredients": "lait, sel, présure (veau)",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "halal-finder NL: melk, zout, stremsel (kalf)",
+  "ingredients": "melk, zout, stremsel (kalf)",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "halal-finder EN: milk, salt, pork rennet",
+  "ingredients": "milk, salt, pork rennet",
+  "expect": "haram"
+ },
+ {
+  "name": "halal-finder FR: lait, sel, présure de porc",
+  "ingredients": "lait, sel, présure de porc",
+  "expect": "haram"
+ },
+ {
+  "name": "halal-finder NL: melk, zout, varkensstremsel",
+  "ingredients": "melk, zout, varkensstremsel",
+  "expect": "haram"
+ },
+ {
+  "name": "halal-finder EN: milk, salt, pig rennet",
+  "ingredients": "milk, salt, pig rennet",
+  "expect": "haram"
+ },
+ {
+  "name": "halal-finder FR: lait, sel, présure porcine",
+  "ingredients": "lait, sel, présure porcine",
+  "expect": "haram"
+ },
+ {
+  "name": "halal-finder NL: melk, zout, stremsel van varkens",
+  "ingredients": "melk, zout, stremsel van varkens",
+  "expect": "haram"
+ },
+ {
+  "name": "halal-finder EN: milk, salt, pepsin",
+  "ingredients": "milk, salt, pepsin",
+  "expect": "doubtful"
+ },
+ {
+  "name": "halal-finder FR: lait, sel, pepsine",
+  "ingredients": "lait, sel, pepsine",
+  "expect": "doubtful"
+ },
+ {
+  "name": "halal-finder NL: melk, zout, pepsine",
+  "ingredients": "melk, zout, pepsine",
+  "expect": "doubtful"
+ },
+ {
+  "name": "halal-finder EN: milk, salt, lipase",
+  "ingredients": "milk, salt, lipase",
+  "expect": "doubtful"
+ },
+ {
+  "name": "halal-finder FR: lait, sel, lipase",
+  "ingredients": "lait, sel, lipase",
+  "expect": "doubtful"
+ },
+ {
+  "name": "halal-finder NL: melk, zout, lipase",
+  "ingredients": "melk, zout, lipase",
+  "expect": "doubtful"
+ },
+ {
+  "name": "halal-finder EN: milk, salt, microbial rennet",
+  "ingredients": "milk, salt, microbial rennet",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "halal-finder FR: lait, sel, présure microbienne",
+  "ingredients": "lait, sel, présure microbienne",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "halal-finder NL: melk, zout, microbieel stremsel",
+  "ingredients": "melk, zout, microbieel stremsel",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "halal-finder EN: milk, salt, rennet (pork)",
+  "ingredients": "milk, salt, rennet (pork)",
+  "expect": "haram"
+ },
+ {
+  "name": "halal-finder FR: lait, sel, présure (porc)",
+  "ingredients": "lait, sel, présure (porc)",
+  "expect": "haram"
+ },
+ {
+  "name": "halal-finder NL: melk, zout, stremsel (varken)",
+  "ingredients": "melk, zout, stremsel (varken)",
+  "expect": "haram"
+ },
+ {
+  "name": "halal-finder EN: cheese (milk, salt)",
+  "ingredients": "cheese (milk, salt)",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "halal-finder FR: fromage (lait, sel)",
+  "ingredients": "fromage (lait, sel)",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "halal-finder NL: kaas (melk, zout)",
+  "ingredients": "kaas (melk, zout)",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "halal-finder EN: whey powder",
+  "ingredients": "whey powder",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "halal-finder FR: lactosérum en poudre",
+  "ingredients": "lactosérum en poudre",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "halal-finder NL: weipoeder",
+  "ingredients": "weipoeder",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "halal-finder EN: mono- and diglycerides of vegetable fatty acids",
+  "ingredients": "mono- and diglycerides of vegetable fatty acids",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "halal-finder FR: mono- et diglycérides d'acides gras végétaux",
+  "ingredients": "mono- et diglycérides d'acides gras végétaux",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "halal-finder NL: mono- en diglyceriden van plantaardige vetzuren",
+  "ingredients": "mono- en diglyceriden van plantaardige vetzuren",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "halal-finder EN: mono- and diglycerides of vegetable and animal fatty acids",
+  "ingredients": "mono- and diglycerides of vegetable and animal fatty acids",
+  "expect": "doubtful"
+ },
+ {
+  "name": "halal-finder FR: mono- et diglycérides d'acides gras végétaux et animaux",
+  "ingredients": "mono- et diglycérides d'acides gras végétaux et animaux",
+  "expect": "doubtful"
+ },
+ {
+  "name": "halal-finder NL: mono- en diglyceriden van plantaardige en dierlijke vetzuren",
+  "ingredients": "mono- en diglyceriden van plantaardige en dierlijke vetzuren",
+  "expect": "doubtful"
+ },
+ {
+  "name": "halal-finder EN: alcohol-free beer (water, barley malt, hops)",
+  "ingredients": "alcohol-free beer (water, barley malt, hops)",
+  "expect": "haram"
+ },
+ {
+  "name": "halal-finder FR: bière sans alcool (eau, malt d'orge, houblon)",
+  "ingredients": "bière sans alcool (eau, malt d'orge, houblon)",
+  "expect": "haram"
+ },
+ {
+  "name": "halal-finder NL: alcoholvrij bier (water, gerstemout, hop)",
+  "ingredients": "alcoholvrij bier (water, gerstemout, hop)",
+  "expect": "haram"
+ },
+ {
+  "name": "halal-finder EN: sugar, ethanol",
+  "ingredients": "sugar, ethanol",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "halal-finder FR: sucre, éthanol",
+  "ingredients": "sucre, éthanol",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "halal-finder NL: suiker, ethanol",
+  "ingredients": "suiker, ethanol",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "halal-finder EN: sugar, glycine",
+  "ingredients": "sugar, glycine",
+  "expect": "doubtful"
+ },
+ {
+  "name": "halal-finder FR: sucre, glycine",
+  "ingredients": "sucre, glycine",
+  "expect": "doubtful"
+ },
+ {
+  "name": "halal-finder NL: suiker, glycine",
+  "ingredients": "suiker, glycine",
+  "expect": "doubtful"
+ },
+ {
+  "name": "halal-finder EN: soya (Glycine max), salt",
+  "ingredients": "soya (Glycine max), salt",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "halal-finder FR: soja (Glycine max), sel",
+  "ingredients": "soja (Glycine max), sel",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "halal-finder NL: sojabonen (Glycine max), zout",
+  "ingredients": "sojabonen (Glycine max), zout",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "halal-finder EN: vitamin D3 (from lanolin)",
+  "ingredients": "vitamin D3 (from lanolin)",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "halal-finder FR: vitamine D3 (de lanoline)",
+  "ingredients": "vitamine D3 (de lanoline)",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "halal-finder NL: vitamine D3 (uit lanoline)",
+  "ingredients": "vitamine D3 (uit lanoline)",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "halal-finder EN: sugar, pectin",
+  "ingredients": "sugar, pectin",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "halal-finder FR: sucre, pectine",
+  "ingredients": "sucre, pectine",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "halal-finder NL: suiker, pectine",
+  "ingredients": "suiker, pectine",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "halal-finder EN: sugar, gelatine",
+  "ingredients": "sugar, gelatine",
+  "expect": "doubtful"
+ },
+ {
+  "name": "halal-finder FR: sucre, gélatine",
+  "ingredients": "sucre, gélatine",
+  "expect": "doubtful"
+ },
+ {
+  "name": "halal-finder NL: suiker, gelatine",
+  "ingredients": "suiker, gelatine",
+  "expect": "doubtful"
+ },
+ {
+  "name": "halal-finder EN: sugar, pork gelatine",
+  "ingredients": "sugar, pork gelatine",
+  "expect": "haram"
+ },
+ {
+  "name": "halal-finder FR: sucre, gélatine de porc",
+  "ingredients": "sucre, gélatine de porc",
+  "expect": "haram"
+ },
+ {
+  "name": "halal-finder NL: suiker, varkensgelatine",
+  "ingredients": "suiker, varkensgelatine",
+  "expect": "haram"
+ },
+ {
+  "name": "halal-finder EN: crab, salt",
+  "ingredients": "crab, salt",
+  "expect": "doubtful"
+ },
+ {
+  "name": "halal-finder FR: crabe, sel",
+  "ingredients": "crabe, sel",
+  "expect": "doubtful"
+ },
+ {
+  "name": "halal-finder NL: krab, zout",
+  "ingredients": "krab, zout",
+  "expect": "doubtful"
+ },
+ {
+  "name": "halal-finder EN: mussels, salt",
+  "ingredients": "mussels, salt",
+  "expect": "doubtful"
+ },
+ {
+  "name": "halal-finder FR: moules, sel",
+  "ingredients": "moules, sel",
+  "expect": "doubtful"
+ },
+ {
+  "name": "halal-finder NL: mosselen, zout",
+  "ingredients": "mosselen, zout",
+  "expect": "doubtful"
+ },
+ {
+  "name": "halal-finder EN: squid, salt",
+  "ingredients": "squid, salt",
+  "expect": "doubtful"
+ },
+ {
+  "name": "halal-finder FR: calamar, sel",
+  "ingredients": "calamar, sel",
+  "expect": "doubtful"
+ },
+ {
+  "name": "halal-finder NL: inktvis, zout",
+  "ingredients": "inktvis, zout",
+  "expect": "doubtful"
+ },
+ {
+  "name": "halal-finder EN: lobster",
+  "ingredients": "lobster",
+  "expect": "doubtful"
+ },
+ {
+  "name": "halal-finder FR: homard",
+  "ingredients": "homard",
+  "expect": "doubtful"
+ },
+ {
+  "name": "halal-finder NL: kreeft",
+  "ingredients": "kreeft",
+  "expect": "doubtful"
+ },
+ {
+  "name": "halal-finder EN: oyster sauce",
+  "ingredients": "oyster sauce",
+  "expect": "doubtful"
+ },
+ {
+  "name": "halal-finder FR: sauce aux huîtres",
+  "ingredients": "sauce aux huîtres",
+  "expect": "doubtful"
+ },
+ {
+  "name": "halal-finder NL: oestersaus",
+  "ingredients": "oestersaus",
+  "expect": "doubtful"
+ },
+ {
+  "name": "halal-finder EN: shrimp, salt",
+  "ingredients": "shrimp, salt",
+  "expect": "doubtful"
+ },
+ {
+  "name": "halal-finder FR: crevettes, sel",
+  "ingredients": "crevettes, sel",
+  "expect": "doubtful"
+ },
+ {
+  "name": "halal-finder NL: garnalen, zout",
+  "ingredients": "garnalen, zout",
+  "expect": "doubtful"
+ },
+ {
+  "name": "halal-finder EN: oyster mushrooms",
+  "ingredients": "oyster mushrooms",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "halal-finder FR: pleurotes",
+  "ingredients": "pleurotes",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "halal-finder NL: oesterzwammen",
+  "ingredients": "oesterzwammen",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "halal-finder EN: crab sticks (surimi)",
+  "ingredients": "crab sticks (surimi)",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "halal-finder FR: crabe sticks (surimi)",
+  "ingredients": "crabe sticks (surimi)",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "halal-finder NL: krabsticks (surimi)",
+  "ingredients": "krabsticks (surimi)",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "halal-finder EN: sugar. may contain crustaceans and molluscs.",
+  "ingredients": "sugar. may contain crustaceans and molluscs.",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "halal-finder FR: sucre. peut contenir des crustacés et mollusques.",
+  "ingredients": "sucre. peut contenir des crustacés et mollusques.",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "halal-finder NL: suiker. kan schaaldieren en weekdieren bevatten.",
+  "ingredients": "suiker. kan schaaldieren en weekdieren bevatten.",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "halal-finder EN: sugar. traces of crustaceans",
+  "ingredients": "sugar. traces of crustaceans",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "halal-finder FR: sucre. traces de crustacés",
+  "ingredients": "sucre. traces de crustacés",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "halal-finder NL: suiker. sporen van schaaldieren",
+  "ingredients": "suiker. sporen van schaaldieren",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "halal-finder EN: shrimp, salt. may contain molluscs",
+  "ingredients": "shrimp, salt. may contain molluscs",
+  "expect": "doubtful"
+ },
+ {
+  "name": "halal-finder FR: crevettes, sel. peut contenir des mollusques",
+  "ingredients": "crevettes, sel. peut contenir des mollusques",
+  "expect": "doubtful"
+ },
+ {
+  "name": "halal-finder NL: garnalen, zout. kan weekdieren bevatten",
+  "ingredients": "garnalen, zout. kan weekdieren bevatten",
+  "expect": "doubtful"
+ },
+ {
+  "name": "halal-finder EN: salmon, salt",
+  "ingredients": "salmon, salt",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "halal-finder FR: saumon, sel",
+  "ingredients": "saumon, sel",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "halal-finder NL: zalm, zout",
+  "ingredients": "zalm, zout",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "halal-finder EN: cricket flour",
+  "ingredients": "cricket flour",
+  "expect": "haram"
+ },
+ {
+  "name": "halal-finder FR: farine de grillon",
+  "ingredients": "farine de grillon",
+  "expect": "haram"
+ },
+ {
+  "name": "halal-finder NL: krekelmeel",
+  "ingredients": "krekelmeel",
+  "expect": "haram"
+ },
+ {
+  "name": "halal-finder EN: mealworm",
+  "ingredients": "mealworm",
+  "expect": "haram"
+ },
+ {
+  "name": "halal-finder FR: ver de farine",
+  "ingredients": "ver de farine",
+  "expect": "haram"
+ },
+ {
+  "name": "halal-finder NL: meelworm",
+  "ingredients": "meelworm",
+  "expect": "haram"
+ },
+ {
+  "name": "halal-finder EN: locust",
+  "ingredients": "locust",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "halal-finder FR: criquet",
+  "ingredients": "criquet",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "halal-finder NL: sprinkhaan",
+  "ingredients": "sprinkhaan",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "halal-finder EN: honey",
+  "ingredients": "honey",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "halal-finder FR: miel",
+  "ingredients": "miel",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "halal-finder NL: honing",
+  "ingredients": "honing",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "halal-finder EN: snails",
+  "ingredients": "snails",
+  "expect": "haram"
+ },
+ {
+  "name": "halal-finder FR: escargots",
+  "ingredients": "escargots",
+  "expect": "haram"
+ },
+ {
+  "name": "halal-finder NL: slakken",
+  "ingredients": "slakken",
+  "expect": "haram"
+ },
+ {
+  "name": "halal-finder EN: escargot aux raisins (flour, raisins)",
+  "ingredients": "escargot aux raisins (flour, raisins)",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "halal-finder FR: escargot aux raisins (farine, raisins)",
+  "ingredients": "escargot aux raisins (farine, raisins)",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "halal-finder NL: escargot aux raisins (bloem, rozijnen)",
+  "ingredients": "escargot aux raisins (bloem, rozijnen)",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "halal-finder EN: frog legs",
+  "ingredients": "frog legs",
+  "expect": "haram"
+ },
+ {
+  "name": "halal-finder FR: cuisses de grenouille",
+  "ingredients": "cuisses de grenouille",
+  "expect": "haram"
+ },
+ {
+  "name": "halal-finder NL: kikkerbilletjes",
+  "ingredients": "kikkerbilletjes",
+  "expect": "haram"
+ },
+ {
+  "name": "halal-finder EN: sugar, carmine",
+  "ingredients": "sugar, carmine",
+  "expect": "haram"
+ },
+ {
+  "name": "halal-finder FR: sucre, carmin",
+  "ingredients": "sucre, carmin",
+  "expect": "haram"
+ },
+ {
+  "name": "halal-finder NL: suiker, karmijn",
+  "ingredients": "suiker, karmijn",
+  "expect": "haram"
+ },
+ {
+  "name": "halal-finder EN: sugar, E120",
+  "ingredients": "sugar, E120",
+  "expect": "haram"
+ },
+ {
+  "name": "halal-finder FR: sucre, E120",
+  "ingredients": "sucre, E120",
+  "expect": "haram"
+ },
+ {
+  "name": "halal-finder NL: suiker, E120",
+  "ingredients": "suiker, E120",
+  "expect": "haram"
+ },
+ {
+  "name": "halal-finder EN: sugar, shellac",
+  "ingredients": "sugar, shellac",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "halal-finder FR: sucre, gomme-laque",
+  "ingredients": "sucre, gomme-laque",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "halal-finder NL: suiker, schellak",
+  "ingredients": "suiker, schellak",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "halal-finder EN: sugar, E904",
+  "ingredients": "sugar, E904",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "halal-finder FR: sucre, E904",
+  "ingredients": "sucre, E904",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "halal-finder NL: suiker, E904",
+  "ingredients": "suiker, E904",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "halal-finder EN: horse meat",
+  "ingredients": "horse meat",
+  "expect": "doubtful"
+ },
+ {
+  "name": "halal-finder FR: viande de cheval",
+  "ingredients": "viande de cheval",
+  "expect": "doubtful"
+ },
+ {
+  "name": "halal-finder NL: paardenvlees",
+  "ingredients": "paardenvlees",
+  "expect": "doubtful"
+ },
+ {
+  "name": "halal-finder EN: horseradish",
+  "ingredients": "horseradish",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "halal-finder FR: raifort",
+  "ingredients": "raifort",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "halal-finder NL: mierikswortel",
+  "ingredients": "mierikswortel",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "halal-finder EN: flavouring (alcohol)",
+  "ingredients": "flavouring (alcohol)",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "halal-finder FR: arôme (alcool)",
+  "ingredients": "arôme (alcool)",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "halal-finder NL: aroma (alcohol)",
+  "ingredients": "aroma (alcohol)",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "halal-finder EN: vanilla extract",
+  "ingredients": "vanilla extract",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "halal-finder FR: extrait de vanille",
+  "ingredients": "extrait de vanille",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "halal-finder NL: vanille-extract",
+  "ingredients": "vanille-extract",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "halal-finder EN: rum flavouring",
+  "ingredients": "rum flavouring",
+  "expect": "doubtful"
+ },
+ {
+  "name": "halal-finder FR: arôme rhum",
+  "ingredients": "arôme rhum",
+  "expect": "doubtful"
+ },
+ {
+  "name": "halal-finder NL: rumaroma",
+  "ingredients": "rumaroma",
+  "expect": "doubtful"
+ },
+ {
+  "name": "halal-finder EN: sugar, wine",
+  "ingredients": "sugar, wine",
+  "expect": "haram"
+ },
+ {
+  "name": "halal-finder FR: sucre, vin",
+  "ingredients": "sucre, vin",
+  "expect": "haram"
+ },
+ {
+  "name": "halal-finder NL: suiker, wijn",
+  "ingredients": "suiker, wijn",
+  "expect": "haram"
+ },
+ {
+  "name": "halal-finder EN: chocolate, liqueur 15% vol",
+  "ingredients": "chocolate, liqueur 15% vol",
+  "expect": "haram"
+ },
+ {
+  "name": "halal-finder FR: chocolat, liqueur 15% vol",
+  "ingredients": "chocolat, liqueur 15% vol",
+  "expect": "haram"
+ },
+ {
+  "name": "halal-finder NL: chocolade, likeur 15% vol",
+  "ingredients": "chocolade, likeur 15% vol",
+  "expect": "haram"
+ },
+ {
+  "name": "halal-finder EN: cheese (milk, cultures, enzymes)",
+  "ingredients": "cheese (milk, cultures, enzymes)",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "halal-finder FR: fromage (lait, ferments, enzymes)",
+  "ingredients": "fromage (lait, ferments, enzymes)",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "halal-finder NL: kaas (melk, zuursel, enzymen)",
+  "ingredients": "kaas (melk, zuursel, enzymen)",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "halal-finder EN: enzymes (porcine)",
+  "ingredients": "enzymes (porcine)",
+  "expect": "haram"
+ },
+ {
+  "name": "halal-finder FR: enzymes (porcines)",
+  "ingredients": "enzymes (porcines)",
+  "expect": "haram"
+ },
+ {
+  "name": "halal-finder NL: enzymen (varken)",
+  "ingredients": "enzymen (varken)",
+  "expect": "haram"
+ },
+ {
+  "name": "halal-finder EN: sugar, kosher gelatine",
+  "ingredients": "sugar, kosher gelatine",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "halal-finder FR: sucre, gélatine casher",
+  "ingredients": "sucre, gélatine casher",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "halal-finder NL: suiker, koosjere gelatine",
+  "ingredients": "suiker, koosjere gelatine",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "halal-finder EN: sugar, gelatine (kosher)",
+  "ingredients": "sugar, gelatine (kosher)",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "halal-finder FR: sucre, gélatine (casher)",
+  "ingredients": "sucre, gélatine (casher)",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "halal-finder NL: suiker, gelatine (koosjer)",
+  "ingredients": "suiker, gelatine (koosjer)",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "halal-finder EN: pork, kosher gelatine",
+  "ingredients": "pork, kosher gelatine",
+  "expect": "haram"
+ },
+ {
+  "name": "halal-finder FR: porc, gélatine casher",
+  "ingredients": "porc, gélatine casher",
+  "expect": "haram"
+ },
+ {
+  "name": "halal-finder NL: varkensvlees, koosjere gelatine",
+  "ingredients": "varkensvlees, koosjere gelatine",
+  "expect": "haram"
+ },
+ {
+  "name": "halal-finder NL: AH mini donuts (E471, E481) with labels ['en:vegetarian']",
+  "ingredients": "TARWEbloem, water, plantaardig vet (palm, palmpit, kokos), suiker, zonnebloemolie, dextrose, gist, 1,3% magerecacaopoeder*, SOJAbloem volleMELKpoeder, zout, vegetarisch WEIpoeder, rijsmiddel (E500, E450), emulgator (E471, E481, E322), magereMELKpoeder, natuurlijk aroma, kleur-stof (E160a), natuurlijk vanillearoma, antioxidant (E300).",
+  "labels": [
+   "en:vegetarian"
+  ],
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "halal-finder NL: AH mini donuts (E471, E481) with labels ['en:vegan']",
+  "ingredients": "TARWEbloem, water, plantaardig vet (palm, palmpit, kokos), suiker, zonnebloemolie, dextrose, gist, 1,3% magerecacaopoeder*, SOJAbloem volleMELKpoeder, zout, vegetarisch WEIpoeder, rijsmiddel (E500, E450), emulgator (E471, E481, E322), magereMELKpoeder, natuurlijk aroma, kleur-stof (E160a), natuurlijk vanillearoma, antioxidant (E300).",
+  "labels": [
+   "en:vegan"
+  ],
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "halal-finder NL: AH mini donuts (E471, E481) with labels ['en:v-label-vegetarian']",
+  "ingredients": "TARWEbloem, water, plantaardig vet (palm, palmpit, kokos), suiker, zonnebloemolie, dextrose, gist, 1,3% magerecacaopoeder*, SOJAbloem volleMELKpoeder, zout, vegetarisch WEIpoeder, rijsmiddel (E500, E450), emulgator (E471, E481, E322), magereMELKpoeder, natuurlijk aroma, kleur-stof (E160a), natuurlijk vanillearoma, antioxidant (E300).",
+  "labels": [
+   "en:v-label-vegetarian"
+  ],
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "halal-finder NL: AH mini donuts (E471, E481) with labels ['en:non-vegetarian']",
+  "ingredients": "TARWEbloem, water, plantaardig vet (palm, palmpit, kokos), suiker, zonnebloemolie, dextrose, gist, 1,3% magerecacaopoeder*, SOJAbloem volleMELKpoeder, zout, vegetarisch WEIpoeder, rijsmiddel (E500, E450), emulgator (E471, E481, E322), magereMELKpoeder, natuurlijk aroma, kleur-stof (E160a), natuurlijk vanillearoma, antioxidant (E300).",
+  "labels": [
+   "en:non-vegetarian"
+  ],
+  "expect": "doubtful"
+ },
+ {
+  "name": "halal-finder NL: AH mini donuts (E471, E481) with labels ['en:not-vegan']",
+  "ingredients": "TARWEbloem, water, plantaardig vet (palm, palmpit, kokos), suiker, zonnebloemolie, dextrose, gist, 1,3% magerecacaopoeder*, SOJAbloem volleMELKpoeder, zout, vegetarisch WEIpoeder, rijsmiddel (E500, E450), emulgator (E471, E481, E322), magereMELKpoeder, natuurlijk aroma, kleur-stof (E160a), natuurlijk vanillearoma, antioxidant (E300).",
+  "labels": [
+   "en:not-vegan"
+  ],
+  "expect": "doubtful"
+ },
+ {
+  "name": "halal-finder NL: AH mini donuts (E471, E481) with labels []",
+  "ingredients": "TARWEbloem, water, plantaardig vet (palm, palmpit, kokos), suiker, zonnebloemolie, dextrose, gist, 1,3% magerecacaopoeder*, SOJAbloem volleMELKpoeder, zout, vegetarisch WEIpoeder, rijsmiddel (E500, E450), emulgator (E471, E481, E322), magereMELKpoeder, natuurlijk aroma, kleur-stof (E160a), natuurlijk vanillearoma, antioxidant (E300).",
+  "labels": [],
+  "expect": "doubtful"
+ },
+ {
+  "name": "halal-finder EN: beef, gelatine, E471 with en:kosher",
+  "ingredients": "beef, salt, gelatine, E471",
+  "labels": [
+   "en:kosher"
+  ],
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "halal-finder EN: wine with en:kosher (kosher allows wine)",
+  "ingredients": "chicken, wine",
+  "labels": [
+   "en:kosher"
+  ],
+  "expect": "haram"
+ },
+ {
+  "name": "halal-finder EN: carmine with en:kosher",
+  "ingredients": "sugar, E120",
+  "labels": [
+   "en:kosher"
+  ],
+  "expect": "haram"
+ },
+ {
+  "name": "halal-finder EN: beef, gelatine, E471 with en:kosher-parve",
+  "ingredients": "beef, salt, gelatine, E471",
+  "labels": [
+   "en:kosher-parve"
+  ],
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "halal-finder EN: wine with en:kosher-parve (kosher allows wine)",
+  "ingredients": "chicken, wine",
+  "labels": [
+   "en:kosher-parve"
+  ],
+  "expect": "haram"
+ },
+ {
+  "name": "halal-finder EN: carmine with en:kosher-parve",
+  "ingredients": "sugar, E120",
+  "labels": [
+   "en:kosher-parve"
+  ],
+  "expect": "haram"
+ },
+ {
+  "name": "halal-finder EN: beef, gelatine, E471 with en:orthodox-union-kosher",
+  "ingredients": "beef, salt, gelatine, E471",
+  "labels": [
+   "en:orthodox-union-kosher"
+  ],
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "halal-finder EN: wine with en:orthodox-union-kosher (kosher allows wine)",
+  "ingredients": "chicken, wine",
+  "labels": [
+   "en:orthodox-union-kosher"
+  ],
+  "expect": "haram"
+ },
+ {
+  "name": "halal-finder EN: carmine with en:orthodox-union-kosher",
+  "ingredients": "sugar, E120",
+  "labels": [
+   "en:orthodox-union-kosher"
+  ],
+  "expect": "haram"
+ },
+ {
+  "name": "halal-finder EN: beef, gelatine, E471 with fr:casher",
+  "ingredients": "beef, salt, gelatine, E471",
+  "labels": [
+   "fr:casher"
+  ],
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "halal-finder EN: wine with fr:casher (kosher allows wine)",
+  "ingredients": "chicken, wine",
+  "labels": [
+   "fr:casher"
+  ],
+  "expect": "haram"
+ },
+ {
+  "name": "halal-finder EN: carmine with fr:casher",
+  "ingredients": "sugar, E120",
+  "labels": [
+   "fr:casher"
+  ],
+  "expect": "haram"
+ },
+ {
+  "name": "halal-finder EN: beef, gelatine, E471 with nl:koosjer",
+  "ingredients": "beef, salt, gelatine, E471",
+  "labels": [
+   "nl:koosjer"
+  ],
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "halal-finder EN: wine with nl:koosjer (kosher allows wine)",
+  "ingredients": "chicken, wine",
+  "labels": [
+   "nl:koosjer"
+  ],
+  "expect": "haram"
+ },
+ {
+  "name": "halal-finder EN: carmine with nl:koosjer",
+  "ingredients": "sugar, E120",
+  "labels": [
+   "nl:koosjer"
+  ],
+  "expect": "haram"
+ },
+ {
+  "name": "halal-finder: sokeri, rommiaromi stays doubtful (spirit flavouring, wine alcohol)",
+  "ingredients": "sokeri, rommiaromi",
+  "expect": "doubtful"
+ },
+ {
+  "name": "halal-finder: Zucker, Weingeist stays doubtful (spirit flavouring, wine alcohol)",
+  "ingredients": "Zucker, Weingeist",
   "expect": "doubtful"
  }
 ]

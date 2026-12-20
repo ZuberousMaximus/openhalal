@@ -57,6 +57,26 @@ _BLANK = re.compile(r"[\s\x1c-\x1f\x85\u00ad\u180e\u200b-\u200f\u202a-\u202e\u20
 _MARKERS = [(re.compile(r"^arome_(?:alcool|viande)_(\w+)$"), r"\1 flavouring"), (re.compile(r"^levure_biere$"), "brewer's yeast"),
             (re.compile(r"^(root|birch|ginger)_beer$"), r"\1 beer"), (re.compile(r"^(malz|ingwer|gember)_bier$"), r"\1bier")]
 _LABELS = set(RULES["halal_labels"])
+# A vegetarian or vegan mark on the whole product (halal-finder 2.1.4, user 2026-12-20: "should read V labels"): the
+# emulsifiers and other additives that may be of animal origin (E471, E481, ...) can't be, so they are not doubtful.
+# Open Food Facts tags: en:vegetarian, en:vegan, en:v-label-vegetarian, ... (never en:non-vegetarian or en:not-vegan).
+_VEG_LABEL = re.compile(r"^(?:[a-z]{2}:)?(?!non|not|no-)[a-z-]*\b(vegan|vegetarian)\b")
+_ACCEPTED_ALCOHOL = {"alcohol", "alcohol-de", "alcohol-fi", "alcohol-ml", "alcohol-bn", "alcohol-hi", "alcohol-so", "alcohol-ar",
+                     "alcohol-ps", "alcohol-zh"}
+# A kosher mark (halal-finder 2.1.4, user 2026-12-20: "Muslims can eat kosher"): no pork, and meat, fat, gelatine,
+# rennet and animal-origin additives are accepted. Alcohol is not (kosher allows wine), and haram words still count.
+_KOSHER_LABEL = re.compile(r"kosher|casher|cacher|koosjer|pareve|parve")
+_KOSHER_CLEARS = ("meat", "animal-fat", "gelatin", "collagen", "rennet", "animal-origin-additive", "animal-origin-item",
+                  "meat-flavouring")
+# Allergy advice ("may contain crustaceans", "peut contenir des mollusques", "kan schaaldieren bevatten") is about
+# traces from the factory, not an ingredient: shellfish named only there does not count.
+_ADVICE = re.compile(r"(?:\bmay (?:also )?contain|\bcan contain|\bproduced (?:in|on)|\bmade (?:in|on) a|\bfactory (?:that|which)"
+                     r"|\btraces? of|\bpeut contenir|\btraces? (?:eventuelles? )?(?:de|d')|\bfabrique dans"
+                     r"|\bbevat mogelijk|\bsporen van|\bkan (?:[a-z]+ ){0,8}?bevatten|\bkann spuren|\bspuren von"
+                     r"|\ballerg\w*(?: advice| info\w*)?\s?:)[^.;]*")
+_NOT_ETHANOL = re.compile(r"arom|wein|wine|wijn|vin")   # a spirit's flavouring, or alcohol named after wine (Weingeist)
+_NOT_RENNET = re.compile(r"peps|lipas|porc|pork|pig|swine|varken|schwein|cerdo|maiale|suin")
+_SHELLAC = re.compile(r"shellac|schellac?k|laque|laca|lacca|\be ?904\b|glaze|lac resin")
 _GELATIN_WORD = re.compile("gelatin|j[ae]latii?n|جيلاتين|젤라틴|جیلاتین|জেলাটিন|जिलेट[िी]न")
 # An emulsifier the ingredient list itself names (E471, E 472e, INS 471, or "mono- and diglycerides" for E471)
 # is judged from the list, where the label may say it is of plant origin. The Open Food Facts additive and
@@ -249,6 +269,26 @@ def check(ingredients: str = "", labels=(), additives=(), tags=()) -> Result:
             if not any(y.rule == r.rule for y in reasons):
                 reasons.append(r)
     certified = any(l.lower() in _LABELS for l in labels)
+    # A kosher mark: meat, fat, gelatine, rennet and animal-origin additives accepted (see _KOSHER_CLEARS).
+    if any(_KOSHER_LABEL.search(str(l).lower()) for l in labels):
+        reasons = [r for r in reasons if not (r.level == "doubtful" and r.rule.startswith(_KOSHER_CLEARS))]
+    # Shellfish named only in allergy advice ("may contain crustaceans") is not an ingredient.
+    if any(r.rule == "shellfish" for r in reasons):
+        text = normalize(ingredients or "")
+        advice = " ".join(m.group(0) for m in _ADVICE.finditer(text))
+        rest = _ADVICE.sub(" ", text)
+        reasons = [r for r in reasons if not (r.rule == "shellfish" and r.found in advice and r.found not in rest)]
+    # Hanafi view (halal-finder, user 2026-12-20): accepted, so not doubtful. Ethanol of unstated origin in small amounts
+    # (flavour carriers, vanilla extract; wine, beer, spirits and alcoholic strengths stay haram, and a spirit's
+    # flavouring such as Finnish rommiaromi and alcohol named after wine such as Weingeist stay doubtful); shellac (an insect
+    # secretion, like honey); rennet and cheese enzymes, also from animals not slaughtered by the rite, but never from
+    # pigs (the pork word itself is haram) and not pepsin or lipase, which are often porcine.
+    reasons = [r for r in reasons if not (r.level == "doubtful" and (
+        (r.rule in _ACCEPTED_ALCOHOL and not _NOT_ETHANOL.search(r.found)) or (r.rule.startswith("animal-origin-additive") and _SHELLAC.search(r.found))
+        or (r.rule == "rennet" and not _NOT_RENNET.search(r.found))))]
+    # A vegetarian or vegan mark: additives that may be of animal origin can't be.
+    if any(_VEG_LABEL.match(str(l).lower()) for l in labels):
+        reasons = [r for r in reasons if not (r.level == "doubtful" and r.rule.startswith("animal-origin-additive"))]
     empty = not _BLANK.sub("", ingredients or "") and not additives and not tags
 
     haram = [r for r in reasons if r.level == "haram"]
