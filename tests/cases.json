@@ -8069,5 +8069,53 @@
   "name": "ML artificial colour is clean",
   "ingredients": "കൃത്രിമ നിറം",
   "expect": "no_forbidden"
+ },
+ {
+  "name": "NL ham with its meat in brackets: turkey, not pork",
+  "ingredients": "ham (kalkoen), zout, dextrose",
+  "expect": "doubtful",
+  "rules": ["meat"]
+ },
+ {
+  "name": "NL ham (kip) is chicken",
+  "ingredients": "Ham (kip 85%), water, zout",
+  "expect": "doubtful",
+  "rules": ["meat"]
+ },
+ {
+  "name": "EN ham (turkey)",
+  "ingredients": "ham (turkey), salt",
+  "expect": "doubtful",
+  "rules": ["meat"]
+ },
+ {
+  "name": "NL plain ham stays pork",
+  "ingredients": "ham, zout",
+  "expect": "haram"
+ },
+ {
+  "name": "NL ham with a pork list in brackets stays pork",
+  "ingredients": "ham (varkensvlees, zout)",
+  "expect": "haram"
+ },
+ {
+  "name": "NL fish gelatin written apart",
+  "ingredients": "suiker, vis gelatine, aroma",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "NL gelatine (vis)",
+  "ingredients": "suiker, gelatine (vis), aroma",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "NL gelatine van vis",
+  "ingredients": "suiker, gelatine van vis",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "NL gelatine of unstated origin stays doubtful",
+  "ingredients": "suiker, gelatine, visolie",
+  "expect": "doubtful"
  }
 ]

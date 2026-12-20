@@ -948,7 +948,7 @@
     },
     {
       "id": "halal-gelatin",
-      "pattern": "gelatine (de )?(boeuf|bovine) halal|gelatine de poisson|fish gelatine?|gelatine (bovine )?certifiee halal|(?<!non-)(?<!non )(?<!not )halal (beef |bovine )?gelatine?|rindergelatine halal|fischgelatine|جيلاتين\\s+(ال)?(بقري\\s+)?حلال|جيلاتين\\s+(ال)?سمك|جيلاتين\\s+(?:ال)?بقري?\\s+(?:ال)?حلال|(?:(?:beef|bovine|rinder) )?gelatine? \\((?:halal|halal beef|beef,? halal|bovine,? halal)\\)|gelatina de pescado|gelatina di pesce|visgelatine|balik jelatini?|(?:helal|halal) (?:sigir |dana )?jelatin\\w*|jelatin \\((?:helal|halal)[^)]{0,20}\\)",
+      "pattern": "gelatine (de )?(boeuf|bovine) halal|gelatine de poisson|fish gelatine?|gelatine (bovine )?certifiee halal|(?<!non-)(?<!non )(?<!not )halal (beef |bovine )?gelatine?|rindergelatine halal|fischgelatine|جيلاتين\\s+(ال)?(بقري\\s+)?حلال|جيلاتين\\s+(ال)?سمك|جيلاتين\\s+(?:ال)?بقري?\\s+(?:ال)?حلال|(?:(?:beef|bovine|rinder) )?gelatine? \\((?:halal|halal beef|beef,? halal|bovine,? halal)\\)|gelatina de pescado|gelatina di pesce|visgelatine|vis ?gelatine|gelatine \\((?:van )?vis\\)|gelatine van vis|gelatine \\((?:of )?fish\\)|balik jelatini?|(?:helal|halal) (?:sigir |dana )?jelatin\\w*|jelatin \\((?:helal|halal)[^)]{0,20}\\)",
       "why": "Gelatin with a stated halal source."
     },
     {
@@ -1093,8 +1093,8 @@
     },
     {
       "id": "not-meat-nl-de",
-      "pattern": "\\bschuimspekjes?\\b|\\b(?:zachte|zoete|roze) spekjes?\\b|\\bspekjes?(?= ?\\((?:suiker|glucose|dextrose|invertsuiker|maiszetmeel|zetmeel|gelatine)[a-z]*[ ,)])|\\bschweine?s?ohr(?:en|chen)?(?= ?\\((?:weizenmehl|mehl|butter|margarine|zucker|blatterteig|weizen)[a-z]*[ ,)(])",
-      "why": "Dutch (schuim)spekjes are marshmallow sweets, and German Schweineohren with a flour and sugar list are palmier biscuits: only the name is removed, the list in brackets is still read."
+      "pattern": "\\bschuimspekjes?\\b|\\b(?:zachte|zoete|roze) spekjes?\\b|\\bspekjes?(?= ?\\((?:suiker|glucose|dextrose|invertsuiker|maiszetmeel|zetmeel|gelatine)[a-z]*[ ,)])|\\bschweine?s?ohr(?:en|chen)?(?= ?\\((?:weizenmehl|mehl|butter|margarine|zucker|blatterteig|weizen)[a-z]*[ ,)(])|\\bham(?= ?\\((?:kalkoen|kip|kippen|rund|runder|turkey|chicken|beef)[a-z]*[ ,)])",
+      "why": "Dutch (schuim)spekjes are marshmallow sweets, and German Schweineohren with a flour and sugar list are palmier biscuits: only the name is removed, the list in brackets is still read. Ham followed by its meat in brackets (Dutch ham (kalkoen), ham (kip); English ham (turkey)) is that meat, not pork: only the word ham is removed, the meat in brackets is still read."
     },
     {
       "id": "plant-additive",
