@@ -513,6 +513,15 @@
       }
     },
     {
+      "id": "beef-gelatin",
+      "level": "doubtful",
+      "pattern": "\\b(?:beef|bovine) gelatine?s?\\b|\\bgelatine?s? (?:de )?(?:boeuf|bovine?)\\b|\\brund(?:er|s)?[ -]?gelatine\\w*|\\brinds?(?:er)?[ -]?gelatine\\w*|\\bgelatine?s? (?:van |vom |from |of )(?:the )?(?:beef|bovine|rund(?:eren)?|rind(?:ern)?)\\b|\\bgelatine?s? \\((?:from |of |van |vom |de )?(?:beef|bovine?|boeuf|rund(?:eren)?|rind(?:ern)?)\\)",
+      "explanation": {
+        "en": "Beef gelatine, so not pork. The pack doesn't say the animal was slaughtered halal.",
+        "fr": "Gélatine de bœuf, donc pas de porc. L’emballage ne dit pas que l’animal a été abattu selon le rite halal."
+      }
+    },
+    {
       "id": "gelatin",
       "level": "doubtful",
       "pattern": "gelatine[a-z]*|\\b(?:gelatin[ae]?|grenetina)\\b|\\b(?:jelatin[a-z]*|j[ae]latiin|zelatyn[a-z]*|liivate[a-z]*|liivatte[a-z]*|(?:e|ins(?: no\\.?)?)[ .\\-–]{0,2}441|gelling agents?\\s?:?\\s?441)\\b|(?<![a-zа-яё])е[ .\\-–]{0,2}441\\b|(?:(?<=\\()|(?<=, )|(?<=,))441(?=\\s*[,)])|جيلاتين|ژلاتین|ژلاتين|(?<![а-яё])желатин[а-яё]*|(?<![α-ω])ζελατιν[α-ω]*|ゼラチン|젤라틴|جیلاتین|\\bj[ae]laa?tiin(?:ka|ku)?\\b|(?<![a-z])[a-z]*(?<!kala)(?<!kalan)liivat+e[a-z]*|জেলাটিন|जिलेट[िी]न|ജെലാറ്റി(?:ൻ|ന്‍|ന്)",

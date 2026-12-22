@@ -66,7 +66,7 @@ _ACCEPTED_ALCOHOL = {"alcohol", "alcohol-de", "alcohol-fi", "alcohol-ml", "alcoh
 # A kosher mark (halal-finder 2.1.4, user 2026-12-20: "Muslims can eat kosher"): no pork, and meat, fat, gelatine,
 # rennet and animal-origin additives are accepted. Alcohol is not (kosher allows wine), and haram words still count.
 _KOSHER_LABEL = re.compile(r"kosher|casher|cacher|koosjer|pareve|parve")
-_KOSHER_CLEARS = ("meat", "animal-fat", "gelatin", "collagen", "rennet", "animal-origin-additive", "animal-origin-item",
+_KOSHER_CLEARS = ("meat", "animal-fat", "gelatin", "beef-gelatin", "collagen", "rennet", "animal-origin-additive", "animal-origin-item",
                   "meat-flavouring")
 # Allergy advice ("may contain crustaceans", "peut contenir des mollusques", "kan schaaldieren bevatten") is about
 # traces from the factory, not an ingredient: shellfish named only there does not count.

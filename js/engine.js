@@ -27,7 +27,7 @@
     // ethanol, shellac, rennet and cheese enzymes (never from pigs; not pepsin or lipase) are accepted.
     const VEG_LABEL = /^(?:[a-z]{2}:)?(?!non|not|no-)[a-z-]*\b(vegan|vegetarian)\b/;
     const KOSHER_LABEL = /kosher|casher|cacher|koosjer|pareve|parve/;
-    const KOSHER_CLEARS = ['meat', 'animal-fat', 'gelatin', 'collagen', 'rennet', 'animal-origin-additive', 'animal-origin-item', 'meat-flavouring'];
+    const KOSHER_CLEARS = ['meat', 'animal-fat', 'gelatin', 'beef-gelatin', 'collagen', 'rennet', 'animal-origin-additive', 'animal-origin-item', 'meat-flavouring'];
     const ACCEPTED_ALCOHOL = new Set(['alcohol', 'alcohol-de', 'alcohol-fi', 'alcohol-ml', 'alcohol-bn', 'alcohol-hi', 'alcohol-so', 'alcohol-ar', 'alcohol-ps', 'alcohol-zh']);
     const ADVICE = /(?:\bmay (?:also )?contain|\bcan contain|\bproduced (?:in|on)|\bmade (?:in|on) a|\bfactory (?:that|which)|\btraces? of|\bpeut contenir|\btraces? (?:eventuelles? )?(?:de|d')|\bfabrique dans|\bbevat mogelijk|\bsporen van|\bkan (?:[a-z]+ ){0,8}?bevatten|\bkann spuren|\bspuren von|\ballerg\w*(?: advice| info\w*)?\s?:)[^.;]*/g;
     const NOT_ETHANOL = /arom|wein|wine|wijn|vin/;

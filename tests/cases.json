@@ -9112,5 +9112,13 @@
   "name": "halal-finder: Zucker, Weingeist stays doubtful (spirit flavouring, wine alcohol)",
   "ingredients": "Zucker, Weingeist",
   "expect": "doubtful"
- }
+ },
+  {"name": "EN beef gelatin", "ingredients": "sugar, beef gelatine", "rules": ["beef-gelatin"], "expect": "doubtful", "reasons": 1},
+  {"name": "EN bovine beef gelatin", "ingredients": "sugar, bovine gelatin", "rules": ["beef-gelatin"], "expect": "doubtful", "reasons": 1},
+  {"name": "FR beef gelatin", "ingredients": "sucre, gélatine de bœuf", "rules": ["beef-gelatin"], "expect": "doubtful", "reasons": 1},
+  {"name": "NL beef gelatin", "ingredients": "suiker, rundergelatine", "rules": ["beef-gelatin"], "expect": "doubtful", "reasons": 1},
+  {"name": "NL bracketed beef gelatin", "ingredients": "suiker, gelatine (rund)", "rules": ["beef-gelatin"], "expect": "doubtful", "reasons": 1},
+  {"name": "DE beef gelatin", "ingredients": "Zucker, Rindergelatine", "rules": ["beef-gelatin"], "expect": "doubtful", "reasons": 1},
+  {"name": "EN beef and pork gelatin", "ingredients": "sugar, gelatine (beef, pork)", "expect": "haram"},
+  {"name": "EN halal beef gelatin", "ingredients": "sugar, halal beef gelatine", "expect": "no_forbidden"}
 ]
